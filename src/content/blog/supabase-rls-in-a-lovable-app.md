@@ -4,7 +4,6 @@ description: 'The Supabase row level security checks I run on a Lovable app befo
 published: 2026-11-29
 updated: 2026-11-29
 service: take-over-an-app
-status: draft
 relatedArticles:
   - vibe-coded-app-security-checklist
   - how-to-take-a-lovable-app-to-production

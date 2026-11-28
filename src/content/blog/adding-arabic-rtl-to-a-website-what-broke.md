@@ -4,7 +4,6 @@ description: 'What broke when this site went live in Arabic: line height, font w
 published: 2026-11-29
 updated: 2026-11-29
 service: arabic-rtl-web-apps
-status: draft
 relatedArticles:
   - mistakes-in-arabic-rtl-web-apps
 faq:
