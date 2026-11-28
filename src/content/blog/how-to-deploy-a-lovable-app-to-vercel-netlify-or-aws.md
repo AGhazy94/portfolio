@@ -1,8 +1,8 @@
 ---
-title: How to deploy a Lovable app to Vercel, Netlify or AWS
+title: 'Lovable hosting: how to deploy to Vercel, Netlify or AWS'
 description: How I move a Lovable app's hosting to Vercel, Netlify, Cloudflare or AWS, for both older Vite apps and newer TanStack Start apps, without breaking sign-in.
 published: 2026-11-09
-updated: 2026-11-12
+updated: 2026-11-28
 service: take-over-an-app
 imageAlt: A blue app package moves from a folder to a server while its database remains connected
 relatedArticles:

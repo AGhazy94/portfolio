@@ -1,8 +1,8 @@
 ---
 title: Fix or rebuild? How to decide on an inherited web app
-description: A way to decide whether an inherited web app should be repaired or rewritten, with the signs that point each way and a safer middle path.
+description: 'Refactor or rewrite? How to decide whether an inherited web app should be repaired or rebuilt, with the signs that point each way and a safer middle path.'
 published: 2026-10-13
-updated: 2026-11-12
+updated: 2026-11-28
 service: take-over-an-app
 relatedArticles:
   - how-to-take-over-a-codebase-from-a-developer-who-left
@@ -19,7 +19,7 @@ faq:
 
 Fix it, in most cases. Rebuild only when an audit shows the data model is wrong across the app, the platform can't be upgraded, or every change breaks something unrelated. Even then, replacing one part at a time is usually safer than starting over.
 
-Someone hands you a web app they didn't build. It works, mostly, and it looks like a mess. The first instinct of many developers is to say "we should rewrite this". Sometimes that's right, but it's usually expensive and almost never the first step. This is how I decide.
+Someone hands you a web app they didn't build. It works, mostly, and it looks like a mess. Developers call this choice refactor vs rewrite, and the first instinct of many is to say "we should rewrite this". Sometimes that's right, but it's usually expensive and almost never the first step. This is how I decide.
 
 ## Why the question is hard
 

@@ -1,0 +1,111 @@
+---
+import { Image } from 'astro:assets';
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Experience from '../components/Experience.astro';
+import Contact from '../components/Contact.astro';
+import Footer from '../components/Footer.astro';
+import ResumeDialog from '../components/ResumeDialog.astro';
+import RichText from '../components/RichText.astro';
+import { useCopy } from '../i18n';
+
+// src/pages/ar/[...page].astro renders this page at /ar/about/.
+const { about, profile, statement, ui, href } = await useCopy(Astro.currentLocale);
+const section = ui.sections.find(({ id }) => id === 'about')!;
+const languages = profile.languages.map(({ name, level }) => `${name} (${level})`).join(ui.about.separator);
+const trail = [{ label: ui.page.home, href: href('/') }, { label: section.title }];
+const nodes = [
+  {
+    '@type': 'BreadcrumbList',
+    itemListElement: trail.map((crumb, index) => ({
+      '@type': 'ListItem',
+      position: index + 1,
+      name: crumb.label,
+      ...(crumb.href ? { item: new URL(crumb.href, Astro.site).href } : {}),
+    })),
+  },
+];
+---
+
+<Layout profilePage title={ui.about.metaTitle} description={ui.about.description} nodes={nodes}>
+  <a href="#content" class="skip-link">
+    {ui.skipLink}
+  </a>
+  <Header contactHref="#contact" />
+  <main id="content">
+    <section aria-labelledby="about-title" class="gutter pt-8 pb-16 md:pt-12 md:pb-24">
+      <div class="mx-auto max-w-page">
+        <nav aria-label={ui.page.breadcrumbLabel} class="text-caption text-muted">
+          <ol class="flex flex-wrap items-center gap-x-2">
+            {trail.map((crumb, index) => (
+              <li class="flex items-center gap-x-2">
+                {index > 0 && <span aria-hidden="true">/</span>}
+                {crumb.href ? (
+                  <a
+                    href={crumb.href}
+                    class="inline-flex min-h-6 items-center transition-colors duration-200 hover:text-fg"
+                  >
+                    {crumb.label}
+                  </a>
+                ) : (
+                  <span aria-current="page">{crumb.label}</span>
+                )}
+              </li>
+            ))}
+          </ol>
+        </nav>
+
+        <div class="mt-10 grid gap-y-10 lg:grid-cols-[1fr_2fr] lg:gap-16">
+          <div>
+            <Image
+              src={profile.portrait}
+              alt={ui.hero.portraitAlt}
+              widths={[320, 640]}
+              sizes="(min-width: 1024px) 320px, 240px"
+              loading="eager"
+              fetchpriority="high"
+              class="aspect-[4/5] w-60 rounded-card bg-surface object-cover lg:w-full lg:max-w-[320px]"
+            />
+            <dl class="mt-8 space-y-5 text-ui">
+              <div>
+                <dt class="text-caption text-muted">{ui.about.location}</dt>
+                <dd class="mt-1 leading-normal text-fg">{profile.location.label}</dd>
+              </div>
+              <div>
+                <dt class="text-caption text-muted">{ui.about.education}</dt>
+                <dd class="mt-1 leading-normal text-fg">
+                  {`${profile.education.degree}${ui.about.separator}`}
+                  <bdi dir="ltr" class="whitespace-nowrap">
+                    {profile.education.years}
+                  </bdi>
+                </dd>
+              </div>
+              <div>
+                <dt class="text-caption text-muted">{ui.about.languages}</dt>
+                <dd class="mt-1 leading-normal text-fg">{languages}</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div>
+            <p class="text-caption font-medium text-muted">{section.title}</p>
+            <h1 id="about-title" class="type-section mt-2 text-fg">
+              {profile.name}
+            </h1>
+            <p class="type-lead mt-4 text-body">{ui.hero.role}</p>
+            <p class="type-statement mt-10 max-w-[26ch] text-fg">{statement}</p>
+            <div class="mt-8 max-w-[62ch] space-y-5 text-reading leading-[1.6] text-body">
+              {about.map((paragraph) => (
+                <RichText source={paragraph} />
+              ))}
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <Experience />
+    <Contact />
+  </main>
+  <Footer />
+  <ResumeDialog />
+</Layout>

@@ -5,7 +5,7 @@ description: 'Full-stack developer, product engineer and native Arabic speaker. 
 cardTitle: 'Arabic and bilingual web apps'
 cardSummary: 'Real right-to-left layouts, Arabic and English together, forms and numbers that behave. Built by a native Arabic speaker.'
 order: 5
-updated: 2026-11-26
+updated: 2026-11-28
 imageAlt: 'Two mirrored app layouts share a blue language switch and matching content blocks'
 lead: 'Real right-to-left layouts, Arabic and English together, forms and numbers that behave. Built by a native Arabic speaker.'
 fit:
@@ -32,6 +32,7 @@ steps:
 experience:
   - "From 2022 to 2024 I built Stake's marketing emails in Arabic and English. Email apps are strict about right-to-left text: several ignored CSS direction, so direction and alignment had to sit on every table and cell, and two-column layouts had to be reordered for Arabic, not just flipped."
   - 'I have also built multi-language products since 2022: the interface of a German e-learning app translated into German, dealer landing pages for German and Swiss markets, and the LEICHT site in several languages on a headless CMS. Arabic is my first language, and I build the logic behind the layout too.'
+  - 'This site runs in Arabic and English. [The Arabic version](/ar/) mirrors the same layouts, with an Arabic typeface, Arabic punctuation and its own share image.'
 terms:
   - 'An audit of your Arabic screens or a scoped build is a fixed price. Ongoing work is monthly.'
   - 'Write below what you are building and which languages and regions it serves.'

@@ -18,10 +18,9 @@
 
   /* Readex Pro holds Arabic glyphs only (unicode-range), so it goes first and Latin falls through to the brand faces. */
   --font-sans:
-    var(--font-readex-pro), var(--font-geist), ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
-  --font-display:
-    var(--font-readex-pro), var(--font-space-grotesk), var(--font-geist), ui-sans-serif, system-ui, sans-serif;
-  --font-accent: var(--font-instrument-serif), Georgia, serif;
+    var(--font-readex-pro), var(--font-plex-sans), ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto,
+    sans-serif;
+  --font-display: var(--font-readex-pro), var(--font-newsreader), Georgia, 'Times New Roman', serif;
 
   --color-bg: #090a10;
   --color-header: rgb(9 10 16 / 0.82);
@@ -96,32 +95,18 @@
   );
 }
 
-/* The hero's one glow; it peaks below the text, where nothing would fall under 4.5:1. */
-@utility hero-glow {
-  background-image: radial-gradient(
-    ellipse 60% 70% at 50% 100%,
-    color-mix(in srgb, var(--color-brand) 34%, transparent),
-    transparent 70%
-  );
-}
-
-/* The italic serif word that carries the brand blue inside a grotesk headline. */
+/* The hero's one emphasised word: the heading face's own italic, in the brand blue. */
 @utility type-accent {
-  font-family: var(--font-accent);
   font-style: italic;
-  font-weight: 400;
-  font-size: 1.12em;
-  line-height: 0.9;
-  letter-spacing: -0.01em;
   color: var(--color-brand);
 }
 
 @utility type-hero {
   font-family: var(--font-display);
-  font-size: 42px;
-  font-weight: 600;
-  line-height: 1.04;
-  letter-spacing: -0.035em;
+  font-size: 44px;
+  font-weight: 500;
+  line-height: 1.05;
+  letter-spacing: -0.022em;
   text-wrap: balance;
 
   @media (min-width: 640px) {
@@ -129,54 +114,54 @@
   }
 
   @media (min-width: 1024px) {
-    font-size: 76px;
+    font-size: 72px;
   }
 }
 
 @utility type-section {
   font-family: var(--font-display);
-  font-size: 34px;
-  font-weight: 600;
-  line-height: 1.06;
-  letter-spacing: -0.03em;
+  font-size: 36px;
+  font-weight: 500;
+  line-height: 1.08;
+  letter-spacing: -0.02em;
   text-wrap: balance;
 
   @media (min-width: 768px) {
-    font-size: 48px;
+    font-size: 50px;
   }
 }
 
 @utility type-statement {
   font-family: var(--font-display);
-  font-size: 28px;
+  font-size: 30px;
   font-weight: 500;
-  line-height: 1.16;
-  letter-spacing: -0.02em;
+  line-height: 1.18;
+  letter-spacing: -0.015em;
   text-wrap: balance;
 
   @media (min-width: 768px) {
-    font-size: 40px;
+    font-size: 42px;
   }
 }
 
 @utility type-company {
   font-family: var(--font-display);
-  font-size: 26px;
-  font-weight: 600;
-  line-height: 1.1;
-  letter-spacing: -0.02em;
+  font-size: 27px;
+  font-weight: 500;
+  line-height: 1.12;
+  letter-spacing: -0.015em;
 
   @media (min-width: 768px) {
-    font-size: 30px;
+    font-size: 32px;
   }
 }
 
 @utility type-project {
   font-family: var(--font-display);
-  font-size: 23px;
-  font-weight: 600;
+  font-size: 24px;
+  font-weight: 500;
   line-height: 1.22;
-  letter-spacing: -0.02em;
+  letter-spacing: -0.012em;
 }
 
 @utility type-lead {
@@ -204,10 +189,10 @@
   .prose-page h2 {
     margin-top: 2.4em;
     font-family: var(--font-display);
-    font-size: 28px;
-    font-weight: 600;
+    font-size: 30px;
+    font-weight: 500;
     line-height: 1.2;
-    letter-spacing: -0.02em;
+    letter-spacing: -0.015em;
     color: var(--color-fg);
     text-wrap: balance;
   }
@@ -370,16 +355,7 @@
   line-height: 1.4;
 }
 
-/* Readex 600 stems are 24% thicker than Space Grotesk 600; 500 matches the English headings' colour. */
-:is(.type-hero, .type-section, .type-company, .type-project, .prose-page h2):lang(ar) {
-  font-weight: 500;
-}
-
-/* Instrument Serif has no Arabic and a slanted Arabic face reads as an error: the accent word keeps only its blue. */
+/* Newsreader has no Arabic and a slanted Arabic face reads as an error: the accent word keeps only its blue. */
 .type-accent:lang(ar) {
-  font-family: inherit;
   font-style: normal;
-  font-weight: inherit;
-  font-size: 1em;
-  line-height: inherit;
 }

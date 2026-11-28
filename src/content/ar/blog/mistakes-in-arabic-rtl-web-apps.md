@@ -4,6 +4,8 @@ description: 'أشيع مشكلات تطبيقات الويب بالعربية،
 published: 2026-10-13
 updated: 2026-11-20
 service: arabic-rtl-web-apps
+relatedArticles:
+  - how-to-hire-a-freelance-developer-in-egypt
 imageAlt: 'تخطيطان يعكس كل منهما اتجاه التنقّل والقراءة، بينما تبقى أزرار تشغيل الوسائط في الاتجاه نفسه'
 faq:
   - question: 'هل يكفي ضبط dir="rtl" لدعم العربية؟'

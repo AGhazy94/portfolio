@@ -30,7 +30,7 @@ function rtlLine(text: string, style: Style) {
   return h(
     'div',
     { ...style, display: 'flex', flexDirection: 'row-reverse', alignItems: 'baseline', columnGap: '0.26em' },
-    words.map((word) => h('div', { fontFamily: /[؀-ۿ]/.test(word) ? 'Readex Pro' : 'Geist' }, word)),
+    words.map((word) => h('div', { fontFamily: /[؀-ۿ]/.test(word) ? 'Readex Pro' : 'IBM Plex Sans' }, word)),
   );
 }
 
@@ -51,7 +51,7 @@ export async function ogCard({ profile, dir }: Card = { profile: english, dir: '
       alignItems: 'center',
       padding: '0 88px',
       backgroundColor: colors.bg,
-      fontFamily: 'Geist',
+      fontFamily: 'IBM Plex Sans',
     },
     [
       img((await backgrounds.get(dir))!, 1200, { position: 'absolute', top: 0, left: 0 }, 630),
@@ -61,11 +61,11 @@ export async function ogCard({ profile, dir }: Card = { profile: english, dir: '
           'div',
           {
             marginTop: 40,
-            fontFamily: 'Space Grotesk',
-            fontWeight: 700,
-            fontSize: 104,
+            fontFamily: 'Newsreader',
+            fontWeight: 600,
+            fontSize: 108,
             lineHeight: 0.98,
-            letterSpacing: -4,
+            letterSpacing: -2.5,
             color: colors.fg,
           },
           profile.name,

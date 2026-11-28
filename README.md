@@ -1,8 +1,8 @@
 # Ahmed Ghazy — Portfolio
 
 Personal site at [ahmed-ghazy.com](https://ahmed-ghazy.com), built from the `dev` branch with
-[Astro](https://astro.build), [Tailwind CSS](https://tailwindcss.com) and [GSAP](https://gsap.com), set in Space Grotesk,
-Geist and Instrument Serif, and deployed on [Netlify](https://www.netlify.com). Earlier versions are frozen, noindex
+[Astro](https://astro.build), [Tailwind CSS](https://tailwindcss.com) and [GSAP](https://gsap.com), set in Newsreader
+and IBM Plex Sans, and deployed on [Netlify](https://www.netlify.com). Earlier versions are frozen, noindex
 archives without analytics: `v1` at [v1.ahmed-ghazy.com](https://v1.ahmed-ghazy.com) and `v2` at
 [v2.ahmed-ghazy.com](https://v2.ahmed-ghazy.com).
 

@@ -14,78 +14,72 @@ const offerEnd = profile.offer.slice(accentAt + profile.offerAccent.length);
 const roleParts = ui.hero.role.split(/(\S+-\S+)/);
 ---
 
-<section
-  id="top"
-  aria-labelledby="hero-title"
-  class="gutter relative isolate overflow-hidden pt-12 pb-20 md:pt-20 md:pb-28 max-sm:rtl:pt-8"
->
-  <div aria-hidden="true" class="hero-glow pointer-events-none absolute inset-x-0 bottom-0 -z-10 h-3/4"></div>
-
-  <div class="mx-auto flex max-w-page flex-col items-center text-center">
-    <p class="inline-flex items-center gap-2 rounded-pill border border-divider bg-surface py-1 pe-3.5 ps-1 text-caption whitespace-nowrap text-body">
-      {/* Arabic descends past the Latin line box, so its label needs the extra room below. */}
-      <span class="rounded-pill bg-loud px-2.5 py-0.5 font-medium text-bg [&:lang(ar)]:pt-px [&:lang(ar)]:pb-1">
-        {ui.hero.badge}
-      </span>
-      {/* The full line needs 320px, so narrower phones get the short one rather than a pill that wraps. */}
-      <span class="max-[379px]:hidden">{ui.hero.availability}</span>
-      <span class="min-[380px]:hidden">{ui.hero.availabilityShort}</span>
-    </p>
-
+<section id="top" aria-labelledby="hero-title" class="gutter pt-10 pb-16 md:pt-16 md:pb-24 max-sm:rtl:pt-8">
+  <div class="mx-auto grid max-w-page gap-y-7 lg:grid-cols-[minmax(0,1fr)_auto] lg:items-end lg:gap-x-16">
     {/* Kept out of the h1 so the alt text doesn't join the heading's name. */}
     <Image
       src={profile.portrait}
       alt={ui.hero.portraitAlt}
-      width={56}
-      height={56}
-      densities={[1, 2]}
+      widths={[128, 320, 640]}
+      sizes="(min-width: 1024px) 320px, 64px"
       loading="eager"
-      class="mt-8 size-14 rounded-full bg-surface object-cover ring-2 ring-brand max-sm:rtl:mt-5"
+      fetchpriority="high"
+      class="size-16 rounded-full bg-surface object-cover lg:order-last lg:h-[400px] lg:w-[320px] lg:rounded-card"
     />
 
-    <h1 id="hero-title" class="mt-4">
-      <span class="block text-ui">
-        <span class="font-medium text-fg">{profile.name}</span>
-        <span class="sr-only">, </span>
-        {/* The dot is drawn, not typed, so crawlers read "name, role" without a stray "·". */}
-        <span class="text-body before:mx-2 max-sm:mt-1 max-sm:block max-sm:before:hidden sm:whitespace-nowrap before:inline-block before:size-[3px] before:rounded-full before:bg-current before:align-middle before:content-[''] max-sm:rtl:text-balance">
-          {roleParts.map((part, index) => (index % 2 ? <span class="whitespace-nowrap">{part}</span> : part))}
+    <div>
+      <h1 id="hero-title">
+        <span class="block text-ui">
+          <span class="font-medium text-fg">{profile.name}</span>
+          <span class="sr-only">, </span>
+          {/* The dot is drawn, not typed, so crawlers read "name, role" without a stray "·". */}
+          <span class="text-body before:mx-2 max-sm:mt-1 max-sm:block max-sm:before:hidden sm:whitespace-nowrap before:inline-block before:size-[3px] before:rounded-full before:bg-current before:align-middle before:content-[''] max-sm:rtl:text-balance">
+            {roleParts.map((part, index) => (index % 2 ? <span class="whitespace-nowrap">{part}</span> : part))}
+          </span>
         </span>
-      </span>
-      <span class="sr-only">. </span>
-      <span class="type-hero mx-auto mt-6 block max-w-[18ch] text-fg max-sm:rtl:text-[clamp(2rem,9.6vw,2.625rem)]">
-        {[offerStart, <span class="type-accent">{profile.offerAccent}</span>, offerEnd]}
-      </span>
-    </h1>
-    <p class="type-lead mt-6 max-w-[44ch] text-pretty text-body max-sm:rtl:mt-4">{profile.offerLead}</p>
+        <span class="sr-only">. </span>
+        <span class="type-hero mt-5 block max-w-[17ch] text-fg max-sm:rtl:text-[clamp(2rem,9.6vw,2.625rem)]">
+          {[offerStart, <span class="type-accent">{profile.offerAccent}</span>, offerEnd]}
+        </span>
+      </h1>
+      <p class="type-lead mt-6 max-w-[40ch] text-pretty text-body max-sm:rtl:mt-4">{profile.offerLead}</p>
 
-    <div class="mt-9 flex flex-wrap items-center justify-center gap-3 max-sm:rtl:mt-6">
-      <a href="#contact" data-primary-cta class="btn-pill min-h-12 bg-loud text-bg max-sm:rtl:px-5">
-        {ui.hero.contact}
-      </a>
-      <a
-        href="#projects"
-        class="btn-pill min-h-12 gap-1 border border-field-border bg-bg/40 pe-5 text-fg hover:border-fg hover:opacity-100"
-      >
-        {ui.hero.work}
-        <Icon name="chevron" class="size-5 -rotate-90 rtl:rotate-90" />
-      </a>
+      <div class="mt-8 flex flex-wrap items-center gap-x-6 gap-y-2 max-sm:rtl:mt-6">
+        <a href="#contact" data-primary-cta class="btn-pill min-h-12 bg-loud text-bg">
+          {ui.hero.contact}
+        </a>
+        <a
+          href="#projects"
+          class="inline-flex min-h-12 items-center gap-1 text-ui font-medium text-fg underline-offset-4 hover:underline"
+        >
+          {ui.hero.work}
+          <Icon name="chevron" class="size-5 -rotate-90 text-accent rtl:rotate-90" />
+        </a>
+      </div>
+
+      <p class="mt-7 text-caption text-muted">
+        <span class="font-medium text-fg">{ui.hero.badge}</span>
+        <span class="sr-only">: </span>
+        <span class="before:mx-2 before:inline-block before:size-[3px] before:rounded-full before:bg-current before:align-middle before:content-['']">
+          {ui.hero.availability}
+        </span>
+      </p>
+
+      <ul aria-label={ui.socialLabel} class="mt-1 flex flex-wrap gap-x-5 text-caption text-body">
+        {profiles.map(({ label, href }) => (
+          <li>
+            <a
+              href={href}
+              target="_blank"
+              rel="noreferrer noopener"
+              class="inline-flex min-h-11 items-center underline decoration-1 underline-offset-3 transition-colors duration-200 hover:text-fg"
+            >
+              {label}
+              <span class="sr-only">{ui.newTab}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
     </div>
-
-    <ul aria-label={ui.socialLabel} class="mt-6 flex flex-wrap justify-center gap-x-5 text-caption text-body">
-      {profiles.map(({ label, href }) => (
-        <li>
-          <a
-            href={href}
-            target="_blank"
-            rel="noreferrer noopener"
-            class="inline-flex min-h-11 items-center underline decoration-1 underline-offset-3 transition-colors duration-200 hover:text-fg"
-          >
-            {label}
-            <span class="sr-only">{ui.newTab}</span>
-          </a>
-        </li>
-      ))}
-    </ul>
   </div>
 </section>

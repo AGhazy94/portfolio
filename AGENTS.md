@@ -42,8 +42,8 @@ No narrative, no restating the code, no section banners. Longer reasoning belong
 ## Non-Negotiable Rules
 
 - No new dependencies without explicit approval. Approved so far: GSAP, and
-  `@fontsource/space-grotesk` + `@fontsource/geist` + `@fontsource/instrument-serif` (satori needs
-  their WOFF files for the OG image and icons), `@fontsource/readex-pro` (2026-11-26, Arabic WOFF for the
+  `@fontsource/newsreader` + `@fontsource/ibm-plex-sans` (2026-11-28; satori needs their WOFF files for the
+  OG image, and they replaced the Space Grotesk, Geist and Instrument Serif packages), `@fontsource/readex-pro` (2026-11-26, Arabic WOFF for the
   `/ar/og.png` card; satori has no bidi, so `rtlLine()` in [src/lib/graphics.ts](src/lib/graphics.ts) lays
   Arabic out word by word), and `knip` (dev only; `npm run knip` finds unused files, exports and dependencies,
   configured in [knip.jsonc](knip.jsonc)), and `@astrojs/markdown-satteri` + `satteri`, pinned to
@@ -109,7 +109,7 @@ No narrative, no restating the code, no section banners. Longer reasoning belong
 - **Brand colours split 60/30/10** (decided 2026-11-19): midnight black `#090A10` is the page (60%),
   electric blue `#2F6BFF` the second colour (30%, as tone and accent: the deep navy Services and
   Contact bands with their blue edge and glow, navy cards, rules, large accent words), sunset orange `#FF7A1A` the loud one (10%: primary buttons, the header
-  Contact pill, the hero badge, the active nav line). Orange never carries text or a button on blue
+  Contact pill, the active nav line). Orange never carries text or a button on blue
   (1.72:1; the logo's full stop is the one exception), and orange buttons carry midnight text (white
   on orange fails AA).
 - **Colours are pinned.** [src/styles/global.css](src/styles/global.css) clears Tailwind's OKLCH
@@ -125,9 +125,13 @@ No narrative, no restating the code, no section banners. Longer reasoning belong
 - **One dark scheme, no theme toggle.** `color-scheme: dark` on `<html>`; the old `theme` storage
   key is removed on load. Content illustrations are drawn in the brand palette (midnight, navy
   panels, blue outlines, one orange accent); new ones follow the prompt in the design system.
-- **Fonts** load through the Astro Fonts API (Fontsource provider): Space Grotesk for display
-  headings, Geist for body and UI, Instrument Serif italic only for the one blue accent word
-  (`type-accent`, `profile.offerAccent`). Use Google Fonts directly only when a font isn't on
+- **Fonts** (Ahmed's pick, 2026-11-28) load through the Astro Fonts API (Fontsource provider): Newsreader
+  for display headings, IBM Plex Sans for body and UI. The one blue accent word (`type-accent`,
+  `profile.offerAccent`) is Newsreader's own italic, never a second display face.
+- **The pages should read as authored, not generated** (2026-11-28, after a slop checker flagged the home
+  page): no status pill, no centred hero stack, no glow behind the hero, no grid of equal icon cards. The
+  hero is left-aligned beside the portrait, and work, services, experience and writing are rows that carry
+  real facts (client, dates, stack). Use Google Fonts directly only when a font isn't on
   Fontsource, and add its origin to the CSP.
 - **Motion is GSAP, loaded through [src/lib/with-motion.ts](src/lib/with-motion.ts)**, which skips
   the download under `prefers-reduced-motion` and waits for load and idle so it never delays LCP.
@@ -136,8 +140,8 @@ No narrative, no restating the code, no section banners. Longer reasoning belong
   The one exception is the phone Experience disclosure, which transitions `grid-template-rows`
   (0fr ↔ 1fr). Never animate `height` itself.
 - **Tailwind v4 renamed the bare utilities.** v3 `rounded` is v4 `rounded-sm`, v3 `backdrop-blur`
-  is v4 `backdrop-blur-sm`. The design is flat: no shadows; the only gradients are the hero's
-  `hero-glow` and the bands' faint top glow.
+  is v4 `backdrop-blur-sm`. The design is flat: no shadows; the only gradient is the bands'
+  faint top glow.
   The important modifier is a suffix:
   `opacity-100!`.
 - **Contact form is Netlify Forms.** Keep `name="contact"`, `data-netlify="true"`, the hidden
@@ -171,9 +175,11 @@ No narrative, no restating the code, no section banners. Longer reasoning belong
 
 ## Project Context
 
-- Page order on `/`: Header → Hero (offer, CTAs) → Projects → Services → Testimonials → Experience
-  → About (statement, facts) → Writing → Contact → Footer. One component per section in `src/components/`.
-  The hero links to selected work; the résumé remains in Experience. The mobile header keeps Contact visible.
+- Page order on `/`: Header → Hero (offer, CTAs, portrait) → Projects → Services → Testimonials → About
+  (statement, first paragraph, link to `/about/`) → Writing → Contact → Footer. One component per section in
+  `src/components/`. `/about/` (and `/ar/about/`) holds the full About text, the facts, Experience and the
+  résumé, carries the `ProfilePage` node, and is where articles link their author.
+  The hero links to selected work; the résumé lives in Experience on `/about/`. The mobile header keeps Contact visible.
 - Audience: clients first (founders, small teams, agencies, Arabic-market brands), recruiters second.
   Positioning (decided 2026-11-26): "Product Engineer · Full-Stack & AI Developer" (`profile.title`;
   `profile.roles` feeds the Person `jobTitle`). A freelance product engineer who takes over stuck web

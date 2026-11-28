@@ -29,7 +29,7 @@ type Copy = typeof source;
 
 // Kept verbatim in every language: links, ids, Netlify field names, tags, published quotes, the WebMCP tool.
 const FIXED = [
-  /^profile\.(name|email|linkedin|upwork|contra|resume|created|updated|knowsAbout|roles|location\.country)\b/,
+  /^profile\.(name|email|linkedin|upwork|contra|sameAs|resume|created|updated|knowsAbout|roles|location\.country)\b/,
   /^profile\.languages\.\d+\.code$/,
   /^profile\.education\.years$/,
   /\.href$/,

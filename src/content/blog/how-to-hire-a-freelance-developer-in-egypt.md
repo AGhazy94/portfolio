@@ -2,10 +2,11 @@
 title: How to hire a freelance developer in Egypt
 description: What to check before hiring a freelance developer in Egypt, from where to look, how to judge the work, time zones, payment, contracts and who owns the code.
 published: 2026-11-16
-updated: 2026-11-20
+updated: 2026-11-28
 service: full-stack-development
 relatedArticles:
   - what-an-mvp-costs-and-what-moves-the-price
+  - freelance-developer-vs-agency-vs-fractional-cto
 imageAlt: A blue pin on a map of Egypt connects to a portfolio folder and a checked milestone card
 faq:
   - question: Is it safe to hire a freelance developer in Egypt?

@@ -63,6 +63,7 @@ export const GET: APIRoute = async ({ site }) => {
     '## Links',
     '',
     `- [Portfolio](${url('/')}): this site`,
+    `- [About](${url('/about/')}): background and experience`,
     // Production only links the Arabic site once it is built there.
     ...(locales.ar.published ? [`- [Arabic version](${url('/ar/')}): this site in Arabic`] : []),
     `- [Résumé (PDF)](${url(profile.resume)}): the full résumé`,
