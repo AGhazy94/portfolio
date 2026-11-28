@@ -2,10 +2,10 @@
 title: 'MVP development cost: what changes the price'
 description: Why MVP development quotes differ so much, the nine things that change the cost, and how to get a number you can trust before you start.
 published: 2026-10-13
-updated: 2026-11-16
+updated: 2026-11-28
 service: mvp-development
 relatedArticles:
-  - fix-or-rebuild-an-inherited-web-app
+  - freelance-developer-vs-agency-vs-fractional-cto
   - what-to-build-before-you-add-ai-to-your-product
 imageAlt: A balance scale compares a compact blue-centred product with a tall stack of extra features
 faq:

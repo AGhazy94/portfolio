@@ -1,5 +1,6 @@
 ---
 import Home from '../index.astro';
+import About from '../about.astro';
 import Privacy from '../privacy.astro';
 import Legal from '../legal.astro';
 import Thanks from '../thanks.astro';
@@ -11,6 +12,7 @@ import { isBuilt, translatedPaths } from '../../i18n';
 // The English pages render in Arabic here; Astro.currentLocale ('ar') switches their copy.
 const pages = {
   '/': Home,
+  '/about/': About,
   '/privacy/': Privacy,
   '/legal/': Legal,
   '/thanks/': Thanks,

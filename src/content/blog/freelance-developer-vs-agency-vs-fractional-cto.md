@@ -2,10 +2,11 @@
 title: Freelance developer, agency or fractional CTO?
 description: How to choose between a freelance developer, an agency and a fractional CTO for a first product, by what each one is good at and where each one breaks down.
 published: 2026-11-16
-updated: 2026-11-20
+updated: 2026-11-28
 service: mvp-development
 relatedArticles:
   - what-an-mvp-costs-and-what-moves-the-price
+  - how-to-hire-a-freelance-developer-in-egypt
 imageAlt: A single pencil, a bundle of pencils and a blue drafting compass point toward the same product
 faq:
   - question: Is a freelancer cheaper than an agency?

@@ -27,19 +27,23 @@ export const img = (src: string, width: number, style: Style, height = width): N
 // satori reads WOFF but not WOFF2, so the files come from the Fontsource packages.
 const faces = [
   {
-    name: 'Instrument Serif',
-    weight: 400,
-    style: 'italic',
-    file: '@fontsource/instrument-serif/files/instrument-serif-latin-400-italic.woff',
+    name: 'Newsreader',
+    weight: 600,
+    style: 'normal',
+    file: '@fontsource/newsreader/files/newsreader-latin-600-normal.woff',
   },
   {
-    name: 'Space Grotesk',
-    weight: 700,
+    name: 'IBM Plex Sans',
+    weight: 400,
     style: 'normal',
-    file: '@fontsource/space-grotesk/files/space-grotesk-latin-700-normal.woff',
+    file: '@fontsource/ibm-plex-sans/files/ibm-plex-sans-latin-400-normal.woff',
   },
-  { name: 'Geist', weight: 400, style: 'normal', file: '@fontsource/geist/files/geist-latin-400-normal.woff' },
-  { name: 'Geist', weight: 500, style: 'normal', file: '@fontsource/geist/files/geist-latin-500-normal.woff' },
+  {
+    name: 'IBM Plex Sans',
+    weight: 500,
+    style: 'normal',
+    file: '@fontsource/ibm-plex-sans/files/ibm-plex-sans-latin-500-normal.woff',
+  },
   {
     name: 'Readex Pro',
     weight: 400,

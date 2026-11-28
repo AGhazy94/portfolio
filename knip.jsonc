@@ -3,10 +3,5 @@
   // Netlify loads local build plugins by path from netlify.toml.
   "entry": ["netlify/plugins/*/index.js"],
   // src/lib/render.ts reads these WOFF files by path for satori; knip can't see a path string.
-  "ignoreDependencies": [
-    "@fontsource/geist",
-    "@fontsource/instrument-serif",
-    "@fontsource/readex-pro",
-    "@fontsource/space-grotesk",
-  ],
+  "ignoreDependencies": ["@fontsource/ibm-plex-sans", "@fontsource/newsreader", "@fontsource/readex-pro"],
 }

@@ -2,8 +2,10 @@
 title: Mistakes in Arabic RTL web apps, and how to avoid them
 description: The most common problems when a web app is shown in Arabic, from broken mirroring, mixed text, numbers, fonts and forms, with the fix for each.
 published: 2026-10-13
-updated: 2026-11-20
+updated: 2026-11-28
 service: arabic-rtl-web-apps
+relatedArticles:
+  - how-to-hire-a-freelance-developer-in-egypt
 imageAlt: Paired layouts mirror their navigation and reading direction while play controls keep the same orientation
 faq:
   - question: Is setting dir="rtl" enough to support Arabic?
@@ -99,5 +101,7 @@ Before you launch:
 4. Check prices, dates and counts.
 5. Switch language on every page and check that you land on the same page in the other language. On one multi-language site I fixed a language switch that sent people to a 404.
 6. Read each screen aloud as a customer would.
+
+This site runs in Arabic and English, so you can see these fixes on a live page: [read this article in Arabic](/ar/blog/mistakes-in-arabic-rtl-web-apps/).
 
 I build [bilingual and Arabic web apps](/services/arabic-rtl-web-apps/) as a full-stack product engineer. If you have a product that looks almost right in Arabic, send it through the form below.

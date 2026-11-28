@@ -12,4 +12,4 @@ export const locales = {
 };
 
 // Pages that exist in every locale; collection pages exist once their translated Markdown does.
-export const sharedPaths = ['/', '/privacy/', '/legal/', '/thanks/'];
+export const sharedPaths = ['/', '/about/', '/privacy/', '/legal/', '/thanks/'];

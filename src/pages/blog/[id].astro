@@ -34,7 +34,7 @@ const nodes = [
     description: data.description,
     datePublished: data.published.toISOString(),
     dateModified: data.updated.toISOString(),
-    author: { '@id': personId, name: profile.name, url: new URL('/', Astro.site).href },
+    author: { '@id': personId, name: profile.name, url: new URL('/about/', Astro.site).href },
     publisher: { '@id': personId },
     isPartOf: { '@id': new URL('/#website', Astro.site).href },
   },

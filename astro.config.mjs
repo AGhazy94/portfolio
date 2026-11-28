@@ -31,6 +31,7 @@ for (const collection of ['services', 'blog', 'work']) {
 }
 const profileSource = readFileSync('./src/data/profile.ts', 'utf8');
 lastmod.set('/', [updatedIn(profileSource) ?? '', ...lastmod.values()].sort().at(-1) ?? '');
+lastmod.set('/about/', updatedIn(profileSource) ?? '');
 // English paths with a live Arabic page; each takes the newer of its English and translation dates.
 const arabicPaths = new Set(sharedPaths);
 for (const collection of ['services', 'blog', 'work']) {
@@ -53,6 +54,7 @@ for (const collection of ['services', 'blog', 'work']) {
 }
 const arabicDates = [...lastmod].filter(([path]) => path.startsWith('/ar/')).map(([, date]) => date);
 lastmod.set('/ar/', [lastmod.get('/') ?? '', ...arabicDates].sort().at(-1) ?? '');
+lastmod.set('/ar/about/', lastmod.get('/about/') ?? '');
 
 export default defineConfig({
   site,
@@ -105,33 +107,24 @@ export default defineConfig({
   ],
   fonts: [
     {
-      name: 'Space Grotesk',
-      cssVariable: '--font-space-grotesk',
+      name: 'Newsreader',
+      cssVariable: '--font-newsreader',
       provider: fontProviders.fontsource(),
-      weights: ['300 700'],
-      styles: ['normal'],
-      subsets: ['latin'],
-      fallbacks: ['ui-sans-serif', 'system-ui', 'sans-serif'],
-    },
-    {
-      name: 'Instrument Serif',
-      cssVariable: '--font-instrument-serif',
-      provider: fontProviders.fontsource(),
-      weights: [400],
-      styles: ['italic'],
+      weights: ['400 700'],
+      styles: ['normal', 'italic'],
       subsets: ['latin'],
       fallbacks: ['Georgia', 'serif'],
     },
     {
-      name: 'Geist',
-      cssVariable: '--font-geist',
+      name: 'IBM Plex Sans',
+      cssVariable: '--font-plex-sans',
       provider: fontProviders.fontsource(),
       weights: ['400 600'],
       styles: ['normal'],
       subsets: ['latin'],
       fallbacks: ['ui-sans-serif', 'system-ui', 'sans-serif'],
     },
-    // Arabic glyphs only: Latin words inside Arabic text keep Space Grotesk and Geist.
+    // Arabic glyphs only: Latin words inside Arabic text keep Newsreader and IBM Plex Sans.
     {
       name: 'Readex Pro',
       cssVariable: '--font-readex-pro',

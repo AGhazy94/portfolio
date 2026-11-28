@@ -20,8 +20,8 @@ export type Project = {
   href?: string;
   caseStudy: string;
   summary: string;
-  // A client logo from src/assets/logos.json, or a neutral icon where the client stays unnamed; rendered through Icon.astro.
-  logo?: 'scriptbee' | 'leicht' | 'building';
+  // A client logo from src/assets/logos.json, rendered through Icon.astro; an unnamed client has none.
+  logo?: 'scriptbee' | 'leicht';
   tags: string[];
 };
 
@@ -43,11 +43,13 @@ export const profile = {
   linkedin: 'https://www.linkedin.com/in/ahmedhg94',
   upwork: 'https://www.upwork.com/freelancers/~01245a63e0d4efbb5a',
   contra: 'https://contra.com/ahmed_ghazy',
+  // Profiles that only join the JSON-LD sameAs list; the links a visitor sees are `socials`.
+  sameAs: ['https://dev.to/aghazy94', 'https://hashnode.com/@ahmedghazy'],
   resume: '/ahmed-ghazy-resume.pdf',
   portrait,
   // JSON-LD ProfilePage dates as full ISO 8601 date-times (Google rejects date-only); bump `updated` whenever the copy changes.
   created: '2026-09-23T00:00:00+03:00',
-  updated: '2026-11-26T00:00:00+02:00',
+  updated: '2026-11-28T00:00:00+02:00',
   knowsAbout: [
     'Product engineering',
     'Full-stack development',
@@ -184,7 +186,6 @@ export const projects: Project[] = [
     caseStudy: '/work/real-estate-platform-audit/',
     summary:
       'Audited the live frontend before changing anything, ranked the problems by how much they hurt users and fixed them in that order, inside the existing app with no rewrite. Error reports went down, and more property pages got indexed by Google.',
-    logo: 'building',
     tags: ['Next.js', 'TypeScript', 'React', 'App Router'],
   },
 ];
@@ -244,7 +245,7 @@ export const ui = {
     { label: 'Services', href: '/services/', section: undefined },
     { label: 'Work', href: '/work/', section: undefined },
     { label: 'Blog', href: '/blog/', section: undefined },
-    { label: 'About', href: '/#about', section: 'about' },
+    { label: 'About', href: '/about/', section: undefined },
     { label: 'Contact', href: '/#contact', section: 'contact' },
   ],
   services: {
@@ -305,7 +306,6 @@ export const ui = {
     role: 'Product engineer, full-stack and AI developer',
     badge: 'Available',
     availability: 'Open to client projects and retainers',
-    availabilityShort: 'Open to client projects',
     contact: 'Get in touch',
     work: 'View selected work',
   },
@@ -409,6 +409,11 @@ export const ui = {
     education: 'Education',
     languages: 'Languages',
     separator: ', ',
+    location: 'Location',
+    more: 'More about me',
+    metaTitle: 'About Ahmed Ghazy | Product Engineer and Full-Stack Developer',
+    description:
+      'I’m Ahmed Ghazy, a freelance product engineer, full-stack and AI developer in Egypt. My background, where I have worked and how I approach a product.',
   },
   consent: {
     label: 'Cookie consent',

@@ -523,10 +523,6 @@
     "en": "Open to client projects and retainers",
     "ar": "لمشاريع العملاء والعقود الشهرية"
   },
-  "ui.hero.availabilityShort": {
-    "en": "Open to client projects",
-    "ar": "لمشاريع العملاء"
-  },
   "ui.hero.contact": {
     "en": "Get in touch",
     "ar": "تواصل معي"
@@ -782,6 +778,22 @@
   "ui.about.separator": {
     "en": ", ",
     "ar": "، "
+  },
+  "ui.about.location": {
+    "en": "Location",
+    "ar": "الموقع"
+  },
+  "ui.about.more": {
+    "en": "More about me",
+    "ar": "المزيد عنّي"
+  },
+  "ui.about.metaTitle": {
+    "en": "About Ahmed Ghazy | Product Engineer and Full-Stack Developer",
+    "ar": "نبذة عن Ahmed Ghazy | مهندس منتجات ومطوّر Full-Stack"
+  },
+  "ui.about.description": {
+    "en": "I’m Ahmed Ghazy, a freelance product engineer, full-stack and AI developer in Egypt. My background, where I have worked and how I approach a product.",
+    "ar": "أنا Ahmed Ghazy، مهندس منتجات مستقل من مصر ومطوّر Full-Stack وذكاء اصطناعي. خلفيتي، وأين عملت، وكيف أتعامل مع المنتج."
   },
   "ui.consent.label": {
     "en": "Cookie consent",

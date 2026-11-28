@@ -39,7 +39,7 @@ const nodes = [
     isPartOf: { '@id': new URL('/#website', Astro.site).href },
     dateModified: data.updated.toISOString(),
     about: { '@id': personId },
-    author: { '@id': personId, name: profile.name, url: new URL('/', Astro.site).href },
+    author: { '@id': personId, name: profile.name, url: new URL('/about/', Astro.site).href },
   },
 ];
 ---
