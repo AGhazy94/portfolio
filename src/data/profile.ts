@@ -594,7 +594,7 @@ export const ui = {
     legal: 'Legal Notice',
     cookies: 'Cookie settings',
     credit:
-      'Built with [Astro](https://astro.build), [Tailwind CSS](https://tailwindcss.com) and [GSAP](https://gsap.com), set in [Space Grotesk](https://fonts.google.com/specimen/Space+Grotesk), [Geist](https://vercel.com/font) and [Instrument Serif](https://fonts.google.com/specimen/Instrument+Serif), and hosted on [Netlify](https://www.netlify.com).',
+      'Built with [Astro](https://astro.build), [Tailwind CSS](https://tailwindcss.com) and [GSAP](https://gsap.com), set in [Newsreader](https://fonts.google.com/specimen/Newsreader) and [IBM Plex Sans](https://fonts.google.com/specimen/IBM+Plex+Sans), and hosted on [Netlify](https://www.netlify.com).',
   },
   notFound: {
     code: '404',

@@ -1128,8 +1128,8 @@
     "ar": "إعدادات ملفات تعريف الارتباط"
   },
   "ui.footer.credit": {
-    "en": "Built with [Astro](https://astro.build), [Tailwind CSS](https://tailwindcss.com) and [GSAP](https://gsap.com), set in [Space Grotesk](https://fonts.google.com/specimen/Space+Grotesk), [Geist](https://vercel.com/font) and [Instrument Serif](https://fonts.google.com/specimen/Instrument+Serif), and hosted on [Netlify](https://www.netlify.com).",
-    "ar": "بُني باستخدام [Astro](https://astro.build) و[Tailwind CSS](https://tailwindcss.com) و[GSAP](https://gsap.com)، وبخطوط [Space Grotesk](https://fonts.google.com/specimen/Space+Grotesk) و[Geist](https://vercel.com/font) و[Instrument Serif](https://fonts.google.com/specimen/Instrument+Serif)، واستُضيف على [Netlify](https://www.netlify.com)."
+    "en": "Built with [Astro](https://astro.build), [Tailwind CSS](https://tailwindcss.com) and [GSAP](https://gsap.com), set in [Newsreader](https://fonts.google.com/specimen/Newsreader) and [IBM Plex Sans](https://fonts.google.com/specimen/IBM+Plex+Sans), and hosted on [Netlify](https://www.netlify.com).",
+    "ar": "بُني باستخدام [Astro](https://astro.build) و[Tailwind CSS](https://tailwindcss.com) و[GSAP](https://gsap.com)، وبخطَّي [Newsreader](https://fonts.google.com/specimen/Newsreader) و[IBM Plex Sans](https://fonts.google.com/specimen/IBM+Plex+Sans)، واستُضيف على [Netlify](https://www.netlify.com)."
   },
   "ui.notFound.title": {
     "en": "Page not found",
