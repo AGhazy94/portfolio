@@ -4,7 +4,6 @@ description: 'فحوص الأمان على مستوى الصفوف التي أج
 published: 2026-11-29
 updated: 2026-11-29
 service: take-over-an-app
-status: draft
 relatedArticles:
   - vibe-coded-app-security-checklist
   - how-to-take-a-lovable-app-to-production
