@@ -85,9 +85,11 @@ No narrative, no restating the code, no section banners. Longer reasoning belong
   `src/content/ar/<collection>/<same-id>.md`. `locales.ar.published` in
   [src/i18n/locales.mjs](src/i18n/locales.mjs) gates production; dev and previews always build
   Arabic, and publishing fails the build while any string is missing. Arabic is published since
-  2026-11-26: [netlify.toml](netlify.toml) sends `/` to `/ar/` (302) when the browser prefers Arabic,
-  never by country, and the header's language switch sets the `nf_lang` cookie (listed in
-  `/privacy/`) so a picked language wins. Layout uses logical utilities
+  2026-11-26: an inline script in [Layout.astro](src/layouts/Layout.astro) sends `/` to `/ar/` when
+  a visitor arriving from outside the site has a browser that prefers Arabic, never by country (a
+  Netlify `Language` redirect did this until 2026-11-29, but its edge cache ignored the cookie). The
+  header's language switch sets the `nf_lang` cookie (listed in `/privacy/`) so a picked language
+  wins. Layout uses logical utilities
   (`ms-`, `pe-`, `start-`, `text-start`), never `ml-`/`pr-`/`left-`; forward chevrons add
   `rtl:rotate-90`. Arabic is set in Readex Pro (Arabic glyphs only, Latin falls through to the brand
   faces) with no tracking and taller display line-heights.

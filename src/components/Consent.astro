@@ -53,10 +53,13 @@ const buttonClass =
   const banner = document.querySelector<HTMLElement>('[data-consent]')!;
   const { measurementId, ahrefsKey, debug } = banner.dataset;
 
-  if (ahrefsKey) loadAhrefs(ahrefsKey);
+  // The English home sets this when it is already sending the visitor to /ar/, which counts the visit itself.
+  const leaving = 'langRedirect' in document.documentElement.dataset;
+
+  if (ahrefsKey && !leaving) loadAhrefs(ahrefsKey);
 
   const apply = () => {
-    if (getConsent() !== 'granted') return;
+    if (leaving || getConsent() !== 'granted') return;
     rememberEntry();
     if (measurementId) loadAnalytics(measurementId, debug !== undefined);
   };
