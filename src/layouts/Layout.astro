@@ -5,6 +5,7 @@ import { Font, getImage } from 'astro:assets';
 import Consent from '../components/Consent.astro';
 import { alternates, locales, useCopy } from '../i18n';
 import { ogCard } from '../lib/graphics';
+import { restoreReferrer, toArabicHome } from '../lib/language-redirect';
 import { colors } from '../lib/tokens.mjs';
 import '../styles/global.css';
 
@@ -40,6 +41,11 @@ const noindex = hidden || import.meta.env.PUBLIC_NOINDEX === 'true';
 const siteVerification = import.meta.env.PUBLIC_GOOGLE_SITE_VERIFICATION;
 // Chrome's WebMCP origin trial token; without it the contact form's tool works only behind a flag.
 const webmcpTrial = import.meta.env.PUBLIC_WEBMCP_ORIGIN_TRIAL;
+const languageScript = home ? { en: toArabicHome, ar: restoreReferrer }[locale] : undefined;
+// Astro hashes only the scripts it bundles, so the CSP learns this inline one's hash here.
+if (languageScript) {
+  Astro.csp?.insertScriptHash(`sha256-${createHash('sha256').update(languageScript).digest('base64')}`);
+}
 
 const site = Astro.site!;
 const canonical = new URL(Astro.url.pathname, site);
@@ -128,6 +134,7 @@ const jsonLd = JSON.stringify(structuredData).replace(/</g, '\\u003c');
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    {languageScript && <script is:inline set:html={languageScript}></script>}
     <title>{title}</title>
     <meta name="description" content={description} />
     <meta name="author" content={profile.name} />

@@ -136,11 +136,14 @@ const contactPill =
     localStorage.removeItem('theme');
   } catch {}
 
-  // Netlify's home-page language redirect reads nf_lang before the browser language, so a picked language sticks.
+  // The home page's language redirect in Layout.astro reads nf_lang before the browser language, so a pick sticks.
   for (const link of document.querySelectorAll<HTMLAnchorElement>('[data-language-switch]')) {
-    link.addEventListener('click', () => {
+    const remember = () => {
       document.cookie = `nf_lang=${link.lang}; path=/; max-age=31536000; samesite=lax; secure`;
-    });
+    };
+    // A middle-click into a new tab fires auxclick, not click; a right-click fires it too and must not count.
+    link.addEventListener('click', remember);
+    link.addEventListener('auxclick', (event) => event.button === 1 && remember());
   }
 
   const menu = document.querySelector<HTMLDetailsElement>('[data-mobile-menu]')!;
