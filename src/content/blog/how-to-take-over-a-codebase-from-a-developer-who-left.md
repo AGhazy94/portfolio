@@ -2,7 +2,7 @@
 title: 'Taking over a website from a previous developer: a checklist'
 description: A checklist for taking over a website or web app from a previous developer, from getting access to shipping a first change without breaking production.
 published: 2026-10-13
-updated: 2026-11-12
+updated: 2026-11-30
 service: take-over-an-app
 relatedArticles:
   - fix-or-rebuild-an-inherited-web-app
@@ -13,6 +13,8 @@ faq:
     answer: Secure access before anything else. List every account the app depends on, make sure you own the ones that matter, and rotate shared passwords and keys. Only then start reading code.
   - question: Can a new developer take over without the old one's help?
     answer: Usually yes, if the code, the hosting and the data are all reachable. A short handover call helps a lot, but it is not required. Missing access is what blocks a takeover. The rest can be worked out from the code.
+  - question: Can another developer take over an unfinished software project?
+    answer: Yes, with the same order of steps. Get access first, then a running copy, then read the code. An unfinished project adds one step before any new work. List what works today and what was only half built, so the next release finishes the parts users need first.
   - question: How do I know whether the code is any good?
     answer: Ask for an audit before you commit to a plan. A short written review of how the app is built, how it is deployed and what is risky will tell you more than a demo. See [fix or rebuild](/blog/fix-or-rebuild-an-inherited-web-app/) for how to read the result.
 ---

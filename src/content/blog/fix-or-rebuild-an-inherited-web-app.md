@@ -2,13 +2,15 @@
 title: Fix or rebuild? How to decide on an inherited web app
 description: 'Refactor or rewrite? How to decide whether an inherited web app should be repaired or rebuilt, with the signs that point each way and a safer middle path.'
 published: 2026-10-13
-updated: 2026-11-28
+updated: 2026-11-30
 service: take-over-an-app
 relatedArticles:
   - how-to-take-over-a-codebase-from-a-developer-who-left
   - what-an-app-audit-should-tell-you
 imageAlt: An existing house with a blue replacement wall beside the foundations of a new build
 faq:
+  - question: When should you rebuild an app instead of fixing it?
+    answer: When an audit shows the data model is wrong across the app, the platform can't be upgraded, or every change breaks something unrelated. One of these alone rarely justifies it. Several together usually do.
   - question: Is a rewrite ever the right call?
     answer: Yes, but less often than developers who dislike the code claim. A rewrite makes sense when the data model is wrong, the platform can't be maintained, or every change breaks something else.
   - question: Can I rebuild in stages instead of all at once?
@@ -62,7 +64,7 @@ Separately, I moved the property pages' data fetching to the server with the Nex
 
 Error reports went down, and more property pages got indexed. I fixed all of it inside the existing app. The [full case study](/work/real-estate-platform-audit/) has the details.
 
-## Signs that point to rebuilding
+## When to rebuild an app
 
 - The data model is wrong in a way that touches every feature.
 - The platform is no longer supported and can't be upgraded.
