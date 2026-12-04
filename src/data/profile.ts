@@ -42,7 +42,8 @@ export const profile = {
   email: 'info@ahmed-ghazy.com',
   linkedin: 'https://www.linkedin.com/in/ahmedhg94',
   upwork: 'https://www.upwork.com/freelancers/~01245a63e0d4efbb5a',
-  contra: 'https://contra.com/ahmed_ghazy',
+  // Contra 302s the bare profile address here and names this one as canonical.
+  contra: 'https://contra.com/ahmed_ghazy/work',
   // Profiles that only join the JSON-LD sameAs list; the links a visitor sees are `socials`.
   sameAs: ['https://dev.to/aghazy94', 'https://hashnode.com/@ahmedghazy'],
   resume: '/ahmed-ghazy-resume.pdf',
