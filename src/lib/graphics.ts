@@ -78,7 +78,8 @@ export async function ogCard({ profile, dir }: Card = { profile: english, dir: '
             display: 'flex',
             flexDirection: 'column',
             ...(rtl ? { alignItems: 'flex-end', rowGap: 4 } : {}),
-            fontSize: 40,
+            // At 40 the longest Arabic line is wider than the column and pushes the portrait off its ring.
+            fontSize: rtl ? 36 : 40,
             fontWeight: 500,
             color: colors.accent,
           },
