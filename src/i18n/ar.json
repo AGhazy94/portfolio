@@ -836,8 +836,8 @@
     "ar": "يوضّح هذا الإشعار المعلومات التي يجمعها الموقع وأسباب استخدامها والخيارات المتاحة لك."
   },
   "ui.privacy.updated": {
-    "en": "Last updated: 26 November 2026.",
-    "ar": "آخر تحديث في 26 نوفمبر 2026."
+    "en": "Last updated: 4 December 2026.",
+    "ar": "آخر تحديث في 4 ديسمبر 2026."
   },
   "ui.privacy.change": {
     "en": "Cookie settings",
@@ -864,8 +864,8 @@
     "ar": "**معلومات الاستخدام:** يقيس هذا الموقع، مثل معظم المواقع، كيفية استخدامه، مثل الصفحات التي زرتها، والموقع أو الحملة التي أحالتك إليه، ونوع المتصفّح والجهاز، وموقعك التقريبي. تُجمع الأعداد الأساسية للزيارات دون ملفات تعريف ارتباط ولا تكشف هويتك. تُستخدم ملفات تعريف الارتباط للتحليلات فقط إذا وافقت عليها."
   },
   "ui.privacy.sections.1.body.2": {
-    "en": "**Technical information:** standard server logs, including IP addresses, are kept to deliver and secure the site. If you accept cookies, the site also remembers how you first found it, so that source can accompany a later enquiry.",
-    "ar": "**المعلومات التقنية:** يحتفظ الموقع بسجلّات الخادم المعتادة، بما فيها عناوين IP، لتشغيل الموقع وتأمينه. إذا وافقت على ملفات تعريف الارتباط، يتذكّر الموقع أيضًا كيف وصلت إليه أول مرة حتى يمكن إرفاق هذا المصدر باستفسار لاحق."
+    "en": "**Technical information:** standard server logs, including IP addresses, are kept to deliver and secure the site. The address of each page requested, with the IP address and browser type that asked for it, also goes to an analytics provider, which uses it to tell search and AI crawlers from people. If you accept cookies, the site also remembers how you first found it, so that source can accompany a later enquiry.",
+    "ar": "**المعلومات التقنية:** يحتفظ الموقع بسجلّات الخادم المعتادة، بما فيها عناوين IP، لتشغيل الموقع وتأمينه. ويُرسَل عنوان كل صفحة تُطلب، مع عنوان IP ونوع المتصفّح الذي طلبها، إلى مزوّد تحليلات يستخدمها للتمييز بين زواحف محركات البحث والذكاء الاصطناعي والزوّار. إذا وافقت على ملفات تعريف الارتباط، يتذكّر الموقع أيضًا كيف وصلت إليه أول مرة حتى يمكن إرفاق هذا المصدر باستفسار لاحق."
   },
   "ui.privacy.sections.2.heading": {
     "en": "How and why I use your information",
@@ -964,8 +964,8 @@
     "ar": "مع من أشارك المعلومات؟"
   },
   "ui.privacy.sections.4.body.0": {
-    "en": "I use trusted service providers for hosting, form handling, spam filtering, email and analytics. They receive only the information they need to provide their services. I do not sell or rent personal data.",
-    "ar": "أستعين بمقدّمي خدمات موثوقين للاستضافة ومعالجة النماذج وتصفية الرسائل المزعجة والبريد الإلكتروني والتحليلات. لا يتلقّون سوى المعلومات التي يحتاجون إليها لتقديم خدماتهم. لا أبيع البيانات الشخصية ولا أؤجّرها."
+    "en": "I use trusted service providers for hosting, content delivery, form handling, spam filtering, email and analytics. They receive only the information they need to provide their services. I do not sell or rent personal data.",
+    "ar": "أستعين بمقدّمي خدمات موثوقين للاستضافة وتوصيل المحتوى ومعالجة النماذج وتصفية الرسائل المزعجة والبريد الإلكتروني والتحليلات. لا يتلقّون سوى المعلومات التي يحتاجون إليها لتقديم خدماتهم. لا أبيع البيانات الشخصية ولا أؤجّرها."
   },
   "ui.privacy.sections.4.body.1": {
     "en": "Some providers may process information outside Egypt or your country. Where the law requires, these transfers are protected by appropriate safeguards; email [info@ahmed-ghazy.com](mailto:info@ahmed-ghazy.com) for details. I may also disclose information where the law requires it.",

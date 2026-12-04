@@ -163,7 +163,9 @@ No narrative, no restating the code, no section banners. Longer reasoning belong
   Analytics counts traffic with no script. Ahrefs Web Analytics (`PUBLIC_AHREFS_ANALYTICS_KEY`,
   production context only) sets no cookies and stores nothing on the device, so
   [src/components/Consent.astro](src/components/Consent.astro) loads it for every visitor, with no
-  banner choice; anything that stores data on the device stays behind consent.
+  banner choice; anything that stores data on the device stays behind consent. Ahrefs Bot Analytics (set up 2026-12-04) reads
+  request logs through a Cloudflare Worker in front of Netlify: URL, IP address, user agent, referrer and status
+  of every request, no cookies; `/privacy/` covers it under technical information.
   GA4 (`PUBLIC_GA_MEASUREMENT_ID`, production context only in `netlify.toml`) loads through
   [src/components/Consent.astro](src/components/Consent.astro) only after "Accept"; the
   choice lasts 12 months and is asked again when `VERSION` in [src/lib/consent.ts](src/lib/consent.ts)

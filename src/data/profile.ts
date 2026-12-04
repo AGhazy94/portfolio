@@ -435,7 +435,7 @@ export const ui = {
     description:
       'How ahmed-ghazy.com collects, uses and protects personal data from contact forms, analytics and essential website services.',
     lead: 'This notice explains what information this website collects, why it is used and the choices available to you.',
-    updated: 'Last updated: 26 November 2026.',
+    updated: 'Last updated: 4 December 2026.',
     change: 'Cookie settings',
     sections: [
       {
@@ -449,7 +449,7 @@ export const ui = {
         body: [
           '**Information you give me:** your name, email address and message, any optional project details, and the page you sent the form from.',
           '**Usage information:** like most websites, this site measures how it is used, such as pages visited, the website or campaign that referred you, browser and device type, and approximate location. Basic visit counts are collected without cookies and do not identify you. Analytics cookies are used only if you accept them.',
-          '**Technical information:** standard server logs, including IP addresses, are kept to deliver and secure the site. If you accept cookies, the site also remembers how you first found it, so that source can accompany a later enquiry.',
+          '**Technical information:** standard server logs, including IP addresses, are kept to deliver and secure the site. The address of each page requested, with the IP address and browser type that asked for it, also goes to an analytics provider, which uses it to tell search and AI crawlers from people. If you accept cookies, the site also remembers how you first found it, so that source can accompany a later enquiry.',
         ],
       },
       {
@@ -506,7 +506,7 @@ export const ui = {
       {
         heading: 'Who I share information with',
         body: [
-          'I use trusted service providers for hosting, form handling, spam filtering, email and analytics. They receive only the information they need to provide their services. I do not sell or rent personal data.',
+          'I use trusted service providers for hosting, content delivery, form handling, spam filtering, email and analytics. They receive only the information they need to provide their services. I do not sell or rent personal data.',
           `Some providers may process information outside Egypt or your country. Where the law requires, these transfers are protected by appropriate safeguards; email [${profile.email}](mailto:${profile.email}) for details. I may also disclose information where the law requires it.`,
         ],
       },
