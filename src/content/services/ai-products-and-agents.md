@@ -7,7 +7,7 @@ cardSummary: 'Agents that call tools, answers from your own data, multi-step AI 
 order: 2
 updated: 2026-12-04
 imageAlt: 'An AI agent connects to a tool panel, a stack of indexed documents and a three-step workflow that ends in a finished result'
-lead: 'I build agents that call your tools, retrieval (RAG) over your own documents and data, AI workflows that take repeated work off your team, and coding-agent setups for engineering teams. All of it inside a real product with accounts, data and deployment.'
+lead: 'I am a freelance AI developer and AI engineer. I build agents that call your tools, retrieval (RAG) over your own documents and data, AI workflows that take repeated work off your team, and coding-agent setups for engineering teams. All of it inside a real product with accounts, data and deployment.'
 fit:
   - 'You want an agent that does a real job in your product: it calls your APIs and tools, runs in the background and reports back.'
   - 'Your team needs answers from its own documents, tickets or database, with the source shown next to each answer.'
@@ -41,6 +41,10 @@ terms:
   - 'I build in TypeScript and Python, with React, Next.js, Node.js and PostgreSQL, and call models through their APIs. A scoped first version gets a fixed price, and ongoing work a monthly one. Model usage is billed by the provider to your account, so that cost is never hidden inside my invoice.'
   - 'Use the form below to describe what the AI should do, who will use it and what data it works with.'
 faq:
+  - question: 'What should I check before I hire an AI developer?'
+    answer: 'Ask for a product they shipped, not a demo. Then ask how they measure whether the answers are right, what happens when a tool or the model API fails, and how they keep the cost per use predictable. On my projects those are the test questions, the logging and the spending cap described on this page.'
+  - question: 'Do I need an AI developer or a machine learning engineer?'
+    answer: 'An AI developer, also called an AI engineer, builds on hosted models: agents, RAG, workflows and the app around them. A machine learning engineer trains and maintains custom models. If your product can run on a hosted model through its API, as most can, you need an AI developer, and that is the work I do.'
   - question: 'What kind of AI work do you take on?'
     answer: 'Agents that call tools and APIs, retrieval (RAG) over your own documents and data, multi-step AI workflows that replace repeated manual work, and Claude Code or Codex setups for engineering teams. I build them with the app around them, so they work with real accounts, data and billing.'
   - question: 'Do you build RAG, so we can ask questions of our own documents?'
