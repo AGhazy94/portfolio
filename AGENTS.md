@@ -107,7 +107,11 @@ No narrative, no restating the code, no section banners. Longer reasoning belong
 - Icons go through [src/components/Icon.astro](src/components/Icon.astro) (Iconify JSON sets);
   never ship a raw `.svg`. The one exception is the logo: [src/lib/mark.ts](src/lib/mark.ts) draws
   the "AG." mark for the header, favicons, touch icons and OG card from one path. Images go through `astro:assets` from `src/assets/`; `public/` is for
-  files served verbatim (the résumé PDF).
+  files served verbatim (the résumé PDFs). `public/ahmed-ghazy-resume.pdf` is the Product Engineer
+  variant the site links; `public/resume/ahmed-ghazy-<variant>-resume.pdf` holds the AI Engineer,
+  Full-Stack Developer, Frontend Developer and Forward Deployed Engineer variants (and a
+  Product Engineer alias in `netlify.toml`) for job applications and client messages, unlinked and
+  `noindex`. Replace a file whenever its Overleaf project changes.
 - **Brand colours split 60/30/10** (decided 2026-11-19): midnight black `#090A10` is the page (60%),
   electric blue `#2F6BFF` the second colour (30%, as tone and accent: the deep navy Services and
   Contact bands with their blue edge and glow, navy cards, rules, large accent words), sunset orange `#FF7A1A` the loud one (10%: primary buttons, the header

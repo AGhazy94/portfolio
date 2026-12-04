@@ -81,3 +81,9 @@
   for = "/_astro/*"
   [headers.values]
     Cache-Control = "public, max-age=31536000, immutable"
+
+# The CV variants are for links sent to recruiters and clients, not for search results.
+[[headers]]
+  for = "/resume/*"
+  [headers.values]
+    X-Robots-Tag = "noindex"
