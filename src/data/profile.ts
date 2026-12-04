@@ -30,7 +30,8 @@ export const profile = {
   // Each title in its most searched wording (US, 2026-12-04): "full stack developer" 8,100 vs "engineer" 2,900, "ai engineer" 22,200 vs "developer" 2,400; the other wording stays as a secondary keyword.
   roles: ['Product Engineer', 'Full-Stack Developer', 'AI Engineer', 'AI Developer', 'Full-Stack Engineer'],
   title: 'Product Engineer · Full-Stack Developer & AI Engineer',
-  seoTitle: 'Product Engineer, Full-Stack Developer & AI Engineer | Ahmed Ghazy',
+  // Name first: Google cuts titles near 60 characters, and the name is what people search.
+  seoTitle: 'Ahmed Ghazy | Product Engineer, Full-Stack Developer & AI Engineer',
   offer: 'I take over web apps that are stuck and ship the next release.',
   // One word of `offer`, set in the italic brand blue.
   offerAccent: 'ship',
@@ -186,7 +187,7 @@ export const projects: Project[] = [
     tags: ['GraphQL', 'Headless CMS', 'i18n', 'Qwik'],
   },
   {
-    name: 'AI real-estate platform: an audit, then the fixes in order',
+    name: 'AI real-estate platform: an audit, then the fixes',
     kind: 'AI platform for real-estate investors · Frontend lead',
     caseStudy: '/work/real-estate-platform-audit/',
     summary:

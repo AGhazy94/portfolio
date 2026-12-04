@@ -1,5 +1,5 @@
 ---
-title: 'Hire an AI Engineer for Agents, RAG and Automation'
+title: 'Hire an AI Developer for Agents, RAG and Automation'
 heading: 'I build AI agents, RAG and AI workflows into real products.'
 description: 'Freelance AI engineer and AI developer for hire. Agents that call tools, RAG over your own data, AI workflow automation and coding-agent setup for teams.'
 cardTitle: 'Build AI agents, RAG and automation'

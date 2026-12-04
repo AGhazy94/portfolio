@@ -4,8 +4,8 @@
     "ar": "مهندس منتجات · مطوّر Full-Stack ومهندس ذكاء اصطناعي"
   },
   "profile.seoTitle": {
-    "en": "Product Engineer, Full-Stack Developer & AI Engineer | Ahmed Ghazy",
-    "ar": "مهندس منتجات ومطوّر Full-Stack ومهندس ذكاء اصطناعي | Ahmed Ghazy"
+    "en": "Ahmed Ghazy | Product Engineer, Full-Stack Developer & AI Engineer",
+    "ar": "Ahmed Ghazy | مهندس منتجات ومطوّر Full-Stack ومهندس ذكاء اصطناعي"
   },
   "profile.offer": {
     "en": "I take over web apps that are stuck and ship the next release.",
@@ -220,7 +220,7 @@
     "ar": "بنيت موقع leicht.com متعدد اللغات باستخدام Qwik، وربطت محتواه بنظام إدارة المحتوى عبر GraphQL، وبنيت أيضًا أداة داخلية لتكوين المطابخ."
   },
   "projects.2.name": {
-    "en": "AI real-estate platform: an audit, then the fixes in order",
+    "en": "AI real-estate platform: an audit, then the fixes",
     "ar": "منصة عقارية بالذكاء الاصطناعي: مراجعة ثم إصلاح حسب الأولوية"
   },
   "projects.2.kind": {
