@@ -1,5 +1,5 @@
 ---
-title: 'ScriptBee: AI chat that keeps running after the tab closes'
+title: 'ScriptBee: AI chat that survives a closed tab'
 description: How I moved ScriptBee's long AI agent runs into background tasks, so an answer is no longer lost when the user refreshes the page.
 kind: AI marketing platform · Client work through caisy
 order: 1

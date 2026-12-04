@@ -1,5 +1,5 @@
 ---
-title: 'AI real-estate platform: an audit, then the fixes in order'
+title: 'AI real-estate platform: an audit, then the fixes'
 description: How I audited the live frontend of an AI platform for real-estate investors, ranked the problems by how much they hurt users and fixed them in that order.
 kind: AI platform for real-estate investors · Frontend lead
 order: 2

@@ -34,10 +34,27 @@
   to = "/ahmed-ghazy-resume.pdf"
   status = 301
 
+# Every variant lives under /resume/ for sending by link; the Product Engineer one is the site's own file.
+[[redirects]]
+  from = "/resume/ahmed-ghazy-product-engineer-resume.pdf"
+  to = "/ahmed-ghazy-resume.pdf"
+  status = 200
+
 # @astrojs/sitemap only emits sitemap-index.xml; some tools guess /sitemap.xml without reading robots.txt.
 [[redirects]]
   from = "/sitemap.xml"
   to = "/sitemap-index.xml"
+  status = 301
+
+# The form lives on the home page; visitors and crawlers still guess /contact, which was a 404.
+[[redirects]]
+  from = "/contact"
+  to = "/#contact"
+  status = 301
+
+[[redirects]]
+  from = "/ar/contact"
+  to = "/ar/#contact"
   status = 301
 
 # Not forced, so built Arabic pages win; an /ar/ address with no translation yet lands on the English page.
@@ -64,3 +81,9 @@
   for = "/_astro/*"
   [headers.values]
     Cache-Control = "public, max-age=31536000, immutable"
+
+# The CV variants are for links sent to recruiters and clients, not for search results.
+[[headers]]
+  for = "/resume/*"
+  [headers.values]
+    X-Robots-Tag = "noindex"

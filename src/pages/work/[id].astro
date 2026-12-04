@@ -31,11 +31,13 @@ const url = new URL(Astro.url.pathname, Astro.site).href;
 const personId = new URL('/#person', Astro.site).href;
 const nodes = [
   {
-    '@type': 'WebPage',
-    '@id': url,
+    '@type': 'Article',
+    '@id': `${url}#article`,
+    mainEntityOfPage: url,
     url,
-    name: data.title,
+    headline: data.title,
     description: data.description,
+    publisher: { '@id': personId },
     isPartOf: { '@id': new URL('/#website', Astro.site).href },
     dateModified: data.updated.toISOString(),
     about: { '@id': personId },

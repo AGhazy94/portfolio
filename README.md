@@ -30,7 +30,9 @@ Each article names a primary `service` and may name up to two `relatedArticles` 
 drive related links on both articles and service pages. Draft articles and case studies remain excluded from production.
 
 The portrait and content illustrations live in `src/assets/` and are resized at build time. The current case-study
-covers are illustrations, not product screenshots. The résumé is served from `public/ahmed-ghazy-resume.pdf`.
+covers are illustrations, not product screenshots. The résumé is served from `public/ahmed-ghazy-resume.pdf`
+(Product Engineer variant). The other variants sit in `public/resume/` for sending by link, with `noindex`:
+`/resume/ahmed-ghazy-<ai-engineer|full-stack-developer|frontend-developer|forward-deployed-engineer|product-engineer>-resume.pdf`.
 
 The home page leads with the offer and selected work, followed by compact service rows, named recommendations,
 experience, About, writing, and contact. Mobile navigation uses a native disclosure and keeps Contact visible. Articles include a visible

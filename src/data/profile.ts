@@ -27,34 +27,40 @@ export type Project = {
 
 export const profile = {
   name: 'Ahmed Ghazy',
-  // Each one a phrase buyers search: "hire ai developer" ~590 and "hire full stack developer" ~480 US searches a month.
-  roles: ['Product Engineer', 'Full-Stack Developer', 'AI Developer'],
-  title: 'Product Engineer · Full-Stack & AI Developer',
-  seoTitle: 'Product Engineer, Full-Stack & AI Developer | Ahmed Ghazy',
+  // Each title in its most searched wording (US, 2026-12-04): "full stack developer" 8,100 vs "engineer" 2,900, "ai engineer" 22,200 vs "developer" 2,400; the other wording stays as a secondary keyword.
+  roles: ['Product Engineer', 'Full-Stack Developer', 'AI Engineer', 'AI Developer', 'Full-Stack Engineer'],
+  title: 'Product Engineer · Full-Stack Developer & AI Engineer',
+  // Name first: Google cuts titles near 60 characters, and the name is what people search.
+  seoTitle: 'Ahmed Ghazy | Product Engineer, Full-Stack Developer & AI Engineer',
   offer: 'I take over web apps that are stuck and ship the next release.',
   // One word of `offer`, set in the italic brand blue.
   offerAccent: 'ship',
   // Says no more than `description` below.
-  offerLead: 'Including apps built with Lovable or Bolt. I also build MVPs and AI features.',
+  offerLead: 'Including apps built with Lovable or Bolt. I also build MVPs and AI agents.',
   description:
-    'Freelance product engineer, full-stack and AI developer in Egypt. I take over stuck web apps, including Lovable and Bolt builds, and build MVPs and AI features.',
+    'Freelance product engineer, full-stack developer and AI engineer in Egypt. I take over stuck apps, even Lovable and Bolt builds, and build MVPs and AI agents.',
   location: { country: 'EG', label: 'Egypt, and open to remote work' },
   email: 'info@ahmed-ghazy.com',
   linkedin: 'https://www.linkedin.com/in/ahmedhg94',
   upwork: 'https://www.upwork.com/freelancers/~01245a63e0d4efbb5a',
-  contra: 'https://contra.com/ahmed_ghazy',
+  // Contra 302s the bare profile address here and names this one as canonical.
+  contra: 'https://contra.com/ahmed_ghazy/work',
   // Profiles that only join the JSON-LD sameAs list; the links a visitor sees are `socials`.
   sameAs: ['https://dev.to/aghazy94', 'https://hashnode.com/@ahmedghazy'],
   resume: '/ahmed-ghazy-resume.pdf',
   portrait,
   // JSON-LD ProfilePage dates as full ISO 8601 date-times (Google rejects date-only); bump `updated` whenever the copy changes.
   created: '2026-09-23T00:00:00+03:00',
-  updated: '2026-11-28T00:00:00+02:00',
+  updated: '2026-12-04T00:00:00+02:00',
   knowsAbout: [
     'Product engineering',
     'Full-stack development',
-    'AI development',
+    'AI engineering',
     'AI agents',
+    'Retrieval-augmented generation (RAG)',
+    'AI workflow automation',
+    'Coding agents',
+    'Python',
     'Taking over existing codebases',
     'MVP development',
     'AI product development',
@@ -86,7 +92,7 @@ export const statement = 'Working in quality taught me to look at software from 
 
 export const about: string[] = [
   'Before my first frontend job, I spent almost three years as a quality analyst at _VOIS (Vodafone), on a UK telecoms account. That’s where I learned to look for what breaks before I change anything, and I still work that way.',
-  'As a product engineer, I start with the problem a feature solves for the people using it, then build it front to back as a full-stack developer, AI features included. I started on the frontend and moved down the stack from there. When a feature needs an API, a database change or an AI step, I build that part too, in Node.js, PostgreSQL and Prisma.',
+  'As a product engineer, I start with the problem a feature solves for the people using it, then build it front to back as a full-stack developer, AI features included. I started on the frontend and moved down the stack from there. When a feature needs an API, a database change or an AI step, I build that part too, in Node.js, Python, PostgreSQL and Prisma.',
   'Away from the keyboard, I’m into **perfumery** and keep adding to my collection. Now and then a good video game takes the whole weekend.',
 ];
 
@@ -102,7 +108,7 @@ export const experience: Experience[] = [
   {
     start: '2025',
     end: 'Present',
-    role: 'Senior Full-Stack Engineer',
+    role: 'Senior Full-Stack Developer',
     company: 'Smart Bricks',
     href: 'https://smart-bricks.com',
     summary: 'AI platform for real-estate investing, backed by a16z speedrun.',
@@ -118,7 +124,7 @@ export const experience: Experience[] = [
   {
     start: '2022',
     end: '2025',
-    role: 'Frontend Engineer',
+    role: 'Frontend Developer',
     company: 'caisy',
     href: 'https://caisy.io',
     summary: 'Headless CMS.',
@@ -132,7 +138,7 @@ export const experience: Experience[] = [
   {
     start: '2022',
     end: '2024',
-    role: 'Frontend Engineer',
+    role: 'Frontend Developer',
     company: 'Stake',
     href: 'https://getstake.com',
     note: 'Part-time',
@@ -146,7 +152,7 @@ export const experience: Experience[] = [
   {
     start: '2022',
     end: '2023',
-    role: 'Frontend Engineer',
+    role: 'Frontend Developer',
     company: 'Independent',
     note: 'Freelance on Upwork',
     summary: 'This is where I started as an engineer.',
@@ -181,7 +187,7 @@ export const projects: Project[] = [
     tags: ['GraphQL', 'Headless CMS', 'i18n', 'Qwik'],
   },
   {
-    name: 'AI real-estate platform: an audit, then the fixes in order',
+    name: 'AI real-estate platform: an audit, then the fixes',
     kind: 'AI platform for real-estate investors · Frontend lead',
     caseStudy: '/work/real-estate-platform-audit/',
     summary:
@@ -252,10 +258,10 @@ export const ui = {
     more: 'Read more',
     indexTitle: 'Services',
     metaTitle: 'Full-Stack and AI Development Services',
-    indexHeading: 'Stuck web apps, MVPs and AI features',
+    indexHeading: 'Stuck web apps, MVPs and AI agents',
     indexLead: 'An app that is stuck or needs a new developer, a first product, or a feature your team needs.',
     indexDescription:
-      'Full-stack and AI development services from a freelance product engineer: taking over stuck web apps, AI features and agents, MVPs and Arabic RTL apps.',
+      'Full-stack and AI development services from a freelance product engineer: taking over stuck web apps, AI agents, RAG and automation, MVPs and Arabic RTL apps.',
     provider: 'Service provider',
   },
   work: {
@@ -264,7 +270,7 @@ export const ui = {
     indexHeading: 'Selected work',
     indexLead: 'Projects, my role, and the decisions behind the work.',
     indexDescription:
-      'Case studies by Ahmed Ghazy, product engineer, full-stack and AI developer: what was built, which parts were his and the stack.',
+      'Case studies by Ahmed Ghazy, product engineer, full-stack developer and AI engineer: what was built, which parts were his and the stack.',
     visit: 'Visit the live site',
     more: 'Read the case study',
     homeMore: 'All case studies',
@@ -303,7 +309,7 @@ export const ui = {
   },
   hero: {
     portraitAlt: 'Portrait of Ahmed Ghazy',
-    role: 'Product engineer, full-stack and AI developer',
+    role: 'Product engineer, full-stack developer and AI engineer',
     badge: 'Available',
     availability: 'Open to client projects and retainers',
     contact: 'Get in touch',
@@ -329,7 +335,7 @@ export const ui = {
     tool: {
       name: 'send_enquiry_to_ahmed',
       description:
-        'Fills in the contact form to send Ahmed Ghazy, a freelance product engineer, full-stack and AI developer, an enquiry about a web app, AI feature, MVP or taking over an existing app. The visitor reviews the form and presses Send; Ahmed replies by email.',
+        'Fills in the contact form to send Ahmed Ghazy, a freelance product engineer, full-stack developer and AI engineer, an enquiry about a web app, AI agent, MVP or taking over an existing app. The visitor reviews the form and presses Send; Ahmed replies by email.',
       params: {
         name: 'Full name of the person sending the enquiry.',
         email: 'Email address Ahmed should reply to.',
@@ -413,7 +419,7 @@ export const ui = {
     more: 'More about me',
     metaTitle: 'About Ahmed Ghazy | Product Engineer and Full-Stack Developer',
     description:
-      'I’m Ahmed Ghazy, a freelance product engineer, full-stack and AI developer in Egypt. My background, where I have worked and how I approach a product.',
+      'I’m Ahmed Ghazy, a freelance product engineer, full-stack developer and AI engineer in Egypt. My background, where I have worked and how I approach a product.',
   },
   consent: {
     label: 'Cookie consent',
@@ -429,7 +435,7 @@ export const ui = {
     description:
       'How ahmed-ghazy.com collects, uses and protects personal data from contact forms, analytics and essential website services.',
     lead: 'This notice explains what information this website collects, why it is used and the choices available to you.',
-    updated: 'Last updated: 26 November 2026.',
+    updated: 'Last updated: 4 December 2026.',
     change: 'Cookie settings',
     sections: [
       {
@@ -443,7 +449,7 @@ export const ui = {
         body: [
           '**Information you give me:** your name, email address and message, any optional project details, and the page you sent the form from.',
           '**Usage information:** like most websites, this site measures how it is used, such as pages visited, the website or campaign that referred you, browser and device type, and approximate location. Basic visit counts are collected without cookies and do not identify you. Analytics cookies are used only if you accept them.',
-          '**Technical information:** standard server logs, including IP addresses, are kept to deliver and secure the site. If you accept cookies, the site also remembers how you first found it, so that source can accompany a later enquiry.',
+          '**Technical information:** standard server logs, including IP addresses, are kept to deliver and secure the site. The address of each page requested, with the IP address and browser type that asked for it, also goes to an analytics provider, which uses it to tell search and AI crawlers from people. If you accept cookies, the site also remembers how you first found it, so that source can accompany a later enquiry.',
         ],
       },
       {
@@ -500,7 +506,7 @@ export const ui = {
       {
         heading: 'Who I share information with',
         body: [
-          'I use trusted service providers for hosting, form handling, spam filtering, email and analytics. They receive only the information they need to provide their services. I do not sell or rent personal data.',
+          'I use trusted service providers for hosting, content delivery, form handling, spam filtering, email and analytics. They receive only the information they need to provide their services. I do not sell or rent personal data.',
           `Some providers may process information outside Egypt or your country. Where the law requires, these transfers are protected by appropriate safeguards; email [${profile.email}](mailto:${profile.email}) for details. I may also disclose information where the law requires it.`,
         ],
       },

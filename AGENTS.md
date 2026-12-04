@@ -107,7 +107,11 @@ No narrative, no restating the code, no section banners. Longer reasoning belong
 - Icons go through [src/components/Icon.astro](src/components/Icon.astro) (Iconify JSON sets);
   never ship a raw `.svg`. The one exception is the logo: [src/lib/mark.ts](src/lib/mark.ts) draws
   the "AG." mark for the header, favicons, touch icons and OG card from one path. Images go through `astro:assets` from `src/assets/`; `public/` is for
-  files served verbatim (the résumé PDF).
+  files served verbatim (the résumé PDFs). `public/ahmed-ghazy-resume.pdf` is the Product Engineer
+  variant the site links; `public/resume/ahmed-ghazy-<variant>-resume.pdf` holds the AI Engineer,
+  Full-Stack Developer, Frontend Developer and Forward Deployed Engineer variants (and a
+  Product Engineer alias in `netlify.toml`) for job applications and client messages, unlinked and
+  `noindex`. Replace a file whenever its Overleaf project changes.
 - **Brand colours split 60/30/10** (decided 2026-11-19): midnight black `#090A10` is the page (60%),
   electric blue `#2F6BFF` the second colour (30%, as tone and accent: the deep navy Services and
   Contact bands with their blue edge and glow, navy cards, rules, large accent words), sunset orange `#FF7A1A` the loud one (10%: primary buttons, the header
@@ -159,7 +163,9 @@ No narrative, no restating the code, no section banners. Longer reasoning belong
   Analytics counts traffic with no script. Ahrefs Web Analytics (`PUBLIC_AHREFS_ANALYTICS_KEY`,
   production context only) sets no cookies and stores nothing on the device, so
   [src/components/Consent.astro](src/components/Consent.astro) loads it for every visitor, with no
-  banner choice; anything that stores data on the device stays behind consent.
+  banner choice; anything that stores data on the device stays behind consent. Ahrefs Bot Analytics (set up 2026-12-04) reads
+  request logs through a Cloudflare Worker in front of Netlify: URL, IP address, user agent, referrer and status
+  of every request, no cookies; `/privacy/` covers it under technical information.
   GA4 (`PUBLIC_GA_MEASUREMENT_ID`, production context only in `netlify.toml`) loads through
   [src/components/Consent.astro](src/components/Consent.astro) only after "Accept"; the
   choice lasts 12 months and is asked again when `VERSION` in [src/lib/consent.ts](src/lib/consent.ts)
@@ -183,16 +189,22 @@ No narrative, no restating the code, no section banners. Longer reasoning belong
   résumé, carries the `ProfilePage` node, and is where articles link their author.
   The hero links to selected work; the résumé lives in Experience on `/about/`. The mobile header keeps Contact visible.
 - Audience: clients first (founders, small teams, agencies, Arabic-market brands), recruiters second.
-  Positioning (decided 2026-11-26): "Product Engineer · Full-Stack & AI Developer" (`profile.title`;
-  `profile.roles` feeds the Person `jobTitle`). A freelance product engineer who takes over stuck web
-  apps and ships the next release, builds MVPs and AI products (LLM features, agents), TypeScript
-  front to back. Product engineer leads (the positioning), full-stack and AI developer carry the
-  buyer searches (US, Keyword Planner, 2026-11-26: "hire ai developer" ~590 a month, "hire full stack
-  developer" ~480, "ai development services" ~1,600, "hire product engineer" ~10). The full-stack
-  and AI service pages keep their "…for Hire" titles. Arabic/RTL is one service page, not the
-  headline. The hero carries no employer or location line. The site's résumé is the Product
-  Engineer variant; the other variants are for job applications. Python and retrieval (RAG) are not
-  claimed anywhere until a shipped project backs them.
+  Positioning (decided 2026-11-26, retitled 2026-12-04): "Product Engineer · Full-Stack Developer &
+  AI Engineer" (`profile.title`; `profile.roles` feeds the Person `jobTitle`). A freelance product
+  engineer who takes over stuck web apps and ships the next release, builds MVPs and AI products
+  (agents with tools, RAG, AI workflow automation, coding-agent setup), TypeScript and Python.
+  **Each title uses its most searched wording, the other kept as a secondary keyword** (Ahmed's rule,
+  US Keyword Planner 2026-12-04): "full stack developer" 8,100 a month vs "engineer" 2,900 (hire
+  480 vs 20); "frontend developer" and "engineer" 1,300 each, but hire 140 vs 10; "product
+  engineer" 3,600 vs "product developer" 590; "ai engineer" 22,200 vs "ai developer" 2,400, though
+  "hire ai developer" 590 beats "hire ai engineer" 210, so the AI service page description also
+  says "AI developer". Past roles follow the same rule (Ahmed's call, 2026-12-04): Senior Full-Stack
+  Developer at Smart Bricks, Frontend Developer at caisy, Stake and Upwork. Product engineer leads (the
+  positioning). The full-stack and AI service pages keep their "Hire …" titles.
+  Arabic/RTL is one service page, not the headline. The hero carries no employer or location line.
+  The site's résumé is the Product Engineer variant; the other variants (AI Engineer among them)
+  are for job applications. Python, RAG and agent loops are claimed on Ahmed's word (2026-12-04,
+  private projects): as skills only, never with a named client, number or result.
 - **This is the 2026-11-19 brand** (midnight, electric blue, sunset orange), built with the
   `ui-ux-pro-max` skill. The design system is the reference; nothing is carried over from earlier
   versions unless the user asks.

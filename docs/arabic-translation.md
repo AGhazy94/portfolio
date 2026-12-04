@@ -31,7 +31,7 @@ Translate the JSON I paste after this message from English into Arabic.
 WHO READS IT
 - Founders, small teams, agencies and brands in Saudi Arabia, the UAE, Egypt and the wider Gulf who
   want to hire a freelance developer. Recruiters second.
-- The site belongs to Ahmed Ghazy, an Egyptian product engineer, full-stack and AI developer who
+- The site belongs to Ahmed Ghazy, an Egyptian product engineer, full-stack developer and AI engineer who
   takes over stuck web apps, builds MVPs and adds AI features (LLM chat, agents). He writes in the
   first person singular ("I").
 
@@ -51,7 +51,7 @@ TERMS
 - Use these Arabic terms consistently:
   product engineer = مهندس منتجات
   full-stack developer = مطوّر Full-Stack
-  AI developer = مطوّر ذكاء اصطناعي
+  AI engineer = مهندس ذكاء اصطناعي ; AI developer = مطوّر ذكاء اصطناعي
   web app = تطبيق ويب ; website = موقع ; MVP = النسخة الأولى (MVP)
   take over an app = أتسلّم التطبيق ; ship the next release = أطلق الإصدار التالي
   case study = دراسة حالة ; services = الخدمات ; résumé = السيرة الذاتية
@@ -99,10 +99,10 @@ to land on: `services/arabic-rtl-web-apps.md`, `services/take-over-an-app.md`,
 ```text
 Translate the Markdown file I paste after this message from English into Arabic, for the same
 website and readers as before: founders and businesses in Saudi Arabia, the UAE, Egypt and the Gulf
-hiring Ahmed Ghazy, an Egyptian product engineer, full-stack and AI developer. Same voice: Modern
+hiring Ahmed Ghazy, an Egyptian product engineer, full-stack developer and AI engineer. Same voice: Modern
 Standard Arabic, plain and direct, first person singular, no claims or numbers the English does not
 have, nothing dropped. Same terms list as before (product engineer = مهندس منتجات, full-stack
-developer = مطوّر Full-Stack, AI developer = مطوّر ذكاء اصطناعي, MVP stays "MVP", brand and
+developer = مطوّر Full-Stack, AI engineer = مهندس ذكاء اصطناعي, AI developer = مطوّر ذكاء اصطناعي, MVP stays "MVP", brand and
 technology names stay in Latin letters, Western digits).
 
 Return ONLY the complete file, starting with the --- line, no commentary and no code fence.

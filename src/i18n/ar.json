@@ -1,11 +1,11 @@
 {
   "profile.title": {
-    "en": "Product Engineer · Full-Stack & AI Developer",
-    "ar": "مهندس منتجات · مطوّر Full-Stack وذكاء اصطناعي"
+    "en": "Product Engineer · Full-Stack Developer & AI Engineer",
+    "ar": "مهندس منتجات · مطوّر Full-Stack ومهندس ذكاء اصطناعي"
   },
   "profile.seoTitle": {
-    "en": "Product Engineer, Full-Stack & AI Developer | Ahmed Ghazy",
-    "ar": "مهندس منتجات ومطوّر Full-Stack وذكاء اصطناعي | Ahmed Ghazy"
+    "en": "Ahmed Ghazy | Product Engineer, Full-Stack Developer & AI Engineer",
+    "ar": "Ahmed Ghazy | مهندس منتجات ومطوّر Full-Stack ومهندس ذكاء اصطناعي"
   },
   "profile.offer": {
     "en": "I take over web apps that are stuck and ship the next release.",
@@ -16,12 +16,12 @@
     "ar": "أطلق"
   },
   "profile.offerLead": {
-    "en": "Including apps built with Lovable or Bolt. I also build MVPs and AI features.",
-    "ar": "ومنها تطبيقات مبنية بـ Lovable أو Bolt. وأبني النسخ الأولى (MVP) وميزات الذكاء الاصطناعي."
+    "en": "Including apps built with Lovable or Bolt. I also build MVPs and AI agents.",
+    "ar": "ومنها تطبيقات مبنية بـ Lovable أو Bolt. وأبني أيضًا النسخ الأولى (MVP) ووكلاء الذكاء الاصطناعي."
   },
   "profile.description": {
-    "en": "Freelance product engineer, full-stack and AI developer in Egypt. I take over stuck web apps, including Lovable and Bolt builds, and build MVPs and AI features.",
-    "ar": "مهندس منتجات مستقل من مصر ومطوّر Full-Stack وذكاء اصطناعي. أتسلّم تطبيقات الويب المتعثّرة، ومنها تطبيقات Lovable وBolt، وأبني نسخًا أولى وميزات ذكاء اصطناعي."
+    "en": "Freelance product engineer, full-stack developer and AI engineer in Egypt. I take over stuck apps, even Lovable and Bolt builds, and build MVPs and AI agents.",
+    "ar": "مهندس منتجات مستقل ومطوّر Full-Stack ومهندس ذكاء اصطناعي من مصر. أتسلّم التطبيقات المتعثّرة، حتى تطبيقات Lovable وBolt، وأبني نسخًا أولى ووكلاء ذكاء اصطناعي."
   },
   "profile.location.label": {
     "en": "Egypt, and open to remote work",
@@ -64,8 +64,8 @@
     "ar": "قبل أول وظيفة لي في تطوير الواجهات، أمضيت نحو 3 سنوات محلّل جودة في \u2066_VOIS (Vodafone)\u2069 ضمن حساب اتصالات في المملكة المتحدة. هناك تعلّمت أن أبحث عمّا يتعطّل قبل أن أغيّر أي شيء، وما زلت أعمل بهذه الطريقة."
   },
   "about.1": {
-    "en": "As a product engineer, I start with the problem a feature solves for the people using it, then build it front to back as a full-stack developer, AI features included. I started on the frontend and moved down the stack from there. When a feature needs an API, a database change or an AI step, I build that part too, in Node.js, PostgreSQL and Prisma.",
-    "ar": "بصفتي مهندس منتجات، أبدأ بالمشكلة التي تحلّها الميزة لمن يستخدمها، ثم أبنيها من الواجهة إلى الخادم بصفتي مطوّر Full-Stack، بما فيها ميزات الذكاء الاصطناعي. بدأت بتطوير الواجهات، ثم توسّعت إلى بقية أجزاء التطبيق. عندما تحتاج الميزة إلى واجهة API أو تعديل في قاعدة البيانات أو خطوة تعتمد على الذكاء الاصطناعي، أنفّذ ذلك أيضًا باستخدام Node.js وPostgreSQL وPrisma."
+    "en": "As a product engineer, I start with the problem a feature solves for the people using it, then build it front to back as a full-stack developer, AI features included. I started on the frontend and moved down the stack from there. When a feature needs an API, a database change or an AI step, I build that part too, in Node.js, Python, PostgreSQL and Prisma.",
+    "ar": "بصفتي مهندس منتجات، أبدأ بالمشكلة التي تحلّها الميزة لمن يستخدمها، ثم أبنيها من الواجهة إلى الخادم بصفتي مطوّر Full-Stack، بما فيها ميزات الذكاء الاصطناعي. بدأت بتطوير الواجهات، ثم توسّعت إلى بقية أجزاء التطبيق. عندما تحتاج الميزة إلى واجهة API أو تعديل في قاعدة البيانات أو خطوة تعتمد على الذكاء الاصطناعي، أنفّذ ذلك أيضًا باستخدام Node.js وPython وPostgreSQL وPrisma."
   },
   "about.2": {
     "en": "Away from the keyboard, I’m into **perfumery** and keep adding to my collection. Now and then a good video game takes the whole weekend.",
@@ -76,8 +76,8 @@
     "ar": "الآن"
   },
   "experience.0.role": {
-    "en": "Senior Full-Stack Engineer",
-    "ar": "مهندس Full-Stack أول"
+    "en": "Senior Full-Stack Developer",
+    "ar": "مطوّر Full-Stack أول"
   },
   "experience.0.company": {
     "en": "Smart Bricks",
@@ -112,8 +112,8 @@
     "ar": "2025"
   },
   "experience.1.role": {
-    "en": "Frontend Engineer",
-    "ar": "مهندس واجهات أمامية"
+    "en": "Frontend Developer",
+    "ar": "مطوّر واجهات أمامية"
   },
   "experience.1.company": {
     "en": "caisy",
@@ -140,8 +140,8 @@
     "ar": "2024"
   },
   "experience.2.role": {
-    "en": "Frontend Engineer",
-    "ar": "مهندس واجهات أمامية"
+    "en": "Frontend Developer",
+    "ar": "مطوّر واجهات أمامية"
   },
   "experience.2.company": {
     "en": "Stake",
@@ -168,8 +168,8 @@
     "ar": "2023"
   },
   "experience.3.role": {
-    "en": "Frontend Engineer",
-    "ar": "مهندس واجهات أمامية"
+    "en": "Frontend Developer",
+    "ar": "مطوّر واجهات أمامية"
   },
   "experience.3.company": {
     "en": "Independent",
@@ -220,7 +220,7 @@
     "ar": "بنيت موقع leicht.com متعدد اللغات باستخدام Qwik، وربطت محتواه بنظام إدارة المحتوى عبر GraphQL، وبنيت أيضًا أداة داخلية لتكوين المطابخ."
   },
   "projects.2.name": {
-    "en": "AI real-estate platform: an audit, then the fixes in order",
+    "en": "AI real-estate platform: an audit, then the fixes",
     "ar": "منصة عقارية بالذكاء الاصطناعي: مراجعة ثم إصلاح حسب الأولوية"
   },
   "projects.2.kind": {
@@ -352,16 +352,16 @@
     "ar": "خدمات تطوير Full-Stack والذكاء الاصطناعي"
   },
   "ui.services.indexHeading": {
-    "en": "Stuck web apps, MVPs and AI features",
-    "ar": "تطبيقات ويب متعثّرة ونسخ أولى وميزات ذكاء اصطناعي"
+    "en": "Stuck web apps, MVPs and AI agents",
+    "ar": "تطبيقات ويب متعثّرة ونسخ أولى ووكلاء ذكاء اصطناعي"
   },
   "ui.services.indexLead": {
     "en": "An app that is stuck or needs a new developer, a first product, or a feature your team needs.",
     "ar": "لديك تطبيق متعثّر أو يحتاج إلى مطوّر جديد، أو تريد بناء نسخة أولى من منتجك أو إضافة ميزة يحتاجها فريقك."
   },
   "ui.services.indexDescription": {
-    "en": "Full-stack and AI development services from a freelance product engineer: taking over stuck web apps, AI features and agents, MVPs and Arabic RTL apps.",
-    "ar": "خدمات Full-Stack والذكاء الاصطناعي من مهندس منتجات مستقل: تسلّم تطبيقات ويب متعثّرة، وبناء ميزات ووكلاء ذكاء اصطناعي ونسخ أولى وتطبيقات عربية."
+    "en": "Full-stack and AI development services from a freelance product engineer: taking over stuck web apps, AI agents, RAG and automation, MVPs and Arabic RTL apps.",
+    "ar": "خدمات Full-Stack والذكاء الاصطناعي من مهندس منتجات مستقل: تسلّم تطبيقات ويب متعثّرة، وبناء وكلاء ذكاء اصطناعي وأنظمة RAG وأتمتة، ونسخ أولى وتطبيقات عربية."
   },
   "ui.services.provider": {
     "en": "Service provider",
@@ -384,8 +384,8 @@
     "ar": "المشاريع، ودوري فيها، والقرارات التي اتخذتها خلال العمل."
   },
   "ui.work.indexDescription": {
-    "en": "Case studies by Ahmed Ghazy, product engineer, full-stack and AI developer: what was built, which parts were his and the stack.",
-    "ar": "دراسات حالة من Ahmed Ghazy، مهندس منتجات ومطوّر Full-Stack وذكاء اصطناعي. ما بُني، وما تولّيتُه في كل مشروع، والتقنيات المستخدمة."
+    "en": "Case studies by Ahmed Ghazy, product engineer, full-stack developer and AI engineer: what was built, which parts were his and the stack.",
+    "ar": "دراسات حالة من Ahmed Ghazy، مهندس منتجات ومطوّر Full-Stack ومهندس ذكاء اصطناعي. ما بُني، وما تولّيتُه في كل مشروع، والتقنيات المستخدمة."
   },
   "ui.work.visit": {
     "en": "Visit the live site",
@@ -512,8 +512,8 @@
     "ar": "صورة شخصية لـ Ahmed Ghazy"
   },
   "ui.hero.role": {
-    "en": "Product engineer, full-stack and AI developer",
-    "ar": "مهندس منتجات ومطوّر Full-Stack ومطوّر ذكاء اصطناعي"
+    "en": "Product engineer, full-stack developer and AI engineer",
+    "ar": "مهندس منتجات ومطوّر Full-Stack ومهندس ذكاء اصطناعي"
   },
   "ui.hero.badge": {
     "en": "Available",
@@ -792,8 +792,8 @@
     "ar": "نبذة عن Ahmed Ghazy | مهندس منتجات ومطوّر Full-Stack"
   },
   "ui.about.description": {
-    "en": "I’m Ahmed Ghazy, a freelance product engineer, full-stack and AI developer in Egypt. My background, where I have worked and how I approach a product.",
-    "ar": "أنا Ahmed Ghazy، مهندس منتجات مستقل من مصر ومطوّر Full-Stack وذكاء اصطناعي. خلفيتي، وأين عملت، وكيف أتعامل مع المنتج."
+    "en": "I’m Ahmed Ghazy, a freelance product engineer, full-stack developer and AI engineer in Egypt. My background, where I have worked and how I approach a product.",
+    "ar": "أنا Ahmed Ghazy، مهندس منتجات مستقل من مصر ومطوّر Full-Stack ومهندس ذكاء اصطناعي. خلفيتي، وأين عملت، وكيف أتعامل مع المنتج."
   },
   "ui.consent.label": {
     "en": "Cookie consent",
@@ -836,8 +836,8 @@
     "ar": "يوضّح هذا الإشعار المعلومات التي يجمعها الموقع وأسباب استخدامها والخيارات المتاحة لك."
   },
   "ui.privacy.updated": {
-    "en": "Last updated: 26 November 2026.",
-    "ar": "آخر تحديث في 26 نوفمبر 2026."
+    "en": "Last updated: 4 December 2026.",
+    "ar": "آخر تحديث في 4 ديسمبر 2026."
   },
   "ui.privacy.change": {
     "en": "Cookie settings",
@@ -864,8 +864,8 @@
     "ar": "**معلومات الاستخدام:** يقيس هذا الموقع، مثل معظم المواقع، كيفية استخدامه، مثل الصفحات التي زرتها، والموقع أو الحملة التي أحالتك إليه، ونوع المتصفّح والجهاز، وموقعك التقريبي. تُجمع الأعداد الأساسية للزيارات دون ملفات تعريف ارتباط ولا تكشف هويتك. تُستخدم ملفات تعريف الارتباط للتحليلات فقط إذا وافقت عليها."
   },
   "ui.privacy.sections.1.body.2": {
-    "en": "**Technical information:** standard server logs, including IP addresses, are kept to deliver and secure the site. If you accept cookies, the site also remembers how you first found it, so that source can accompany a later enquiry.",
-    "ar": "**المعلومات التقنية:** يحتفظ الموقع بسجلّات الخادم المعتادة، بما فيها عناوين IP، لتشغيل الموقع وتأمينه. إذا وافقت على ملفات تعريف الارتباط، يتذكّر الموقع أيضًا كيف وصلت إليه أول مرة حتى يمكن إرفاق هذا المصدر باستفسار لاحق."
+    "en": "**Technical information:** standard server logs, including IP addresses, are kept to deliver and secure the site. The address of each page requested, with the IP address and browser type that asked for it, also goes to an analytics provider, which uses it to tell search and AI crawlers from people. If you accept cookies, the site also remembers how you first found it, so that source can accompany a later enquiry.",
+    "ar": "**المعلومات التقنية:** يحتفظ الموقع بسجلّات الخادم المعتادة، بما فيها عناوين IP، لتشغيل الموقع وتأمينه. ويُرسَل عنوان كل صفحة تُطلب، مع عنوان IP ونوع المتصفّح الذي طلبها، إلى مزوّد تحليلات يستخدمها للتمييز بين زواحف محركات البحث والذكاء الاصطناعي والزوّار. إذا وافقت على ملفات تعريف الارتباط، يتذكّر الموقع أيضًا كيف وصلت إليه أول مرة حتى يمكن إرفاق هذا المصدر باستفسار لاحق."
   },
   "ui.privacy.sections.2.heading": {
     "en": "How and why I use your information",
@@ -964,8 +964,8 @@
     "ar": "مع من أشارك المعلومات؟"
   },
   "ui.privacy.sections.4.body.0": {
-    "en": "I use trusted service providers for hosting, form handling, spam filtering, email and analytics. They receive only the information they need to provide their services. I do not sell or rent personal data.",
-    "ar": "أستعين بمقدّمي خدمات موثوقين للاستضافة ومعالجة النماذج وتصفية الرسائل المزعجة والبريد الإلكتروني والتحليلات. لا يتلقّون سوى المعلومات التي يحتاجون إليها لتقديم خدماتهم. لا أبيع البيانات الشخصية ولا أؤجّرها."
+    "en": "I use trusted service providers for hosting, content delivery, form handling, spam filtering, email and analytics. They receive only the information they need to provide their services. I do not sell or rent personal data.",
+    "ar": "أستعين بمقدّمي خدمات موثوقين للاستضافة وتوصيل المحتوى ومعالجة النماذج وتصفية الرسائل المزعجة والبريد الإلكتروني والتحليلات. لا يتلقّون سوى المعلومات التي يحتاجون إليها لتقديم خدماتهم. لا أبيع البيانات الشخصية ولا أؤجّرها."
   },
   "ui.privacy.sections.4.body.1": {
     "en": "Some providers may process information outside Egypt or your country. Where the law requires, these transfers are protected by appropriate safeguards; email [info@ahmed-ghazy.com](mailto:info@ahmed-ghazy.com) for details. I may also disclose information where the law requires it.",

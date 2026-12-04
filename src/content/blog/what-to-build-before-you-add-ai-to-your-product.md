@@ -95,4 +95,4 @@ Say clearly that a feature is AI-generated, and give users a way to correct or r
 
 ## If you're planning one
 
-Most of this list is product work, and that is the part I build. I build the interface, the model calls, the tools, the background tasks and the data around them. [The AI page](/services/ai-products-and-agents/) shows how I'd start, and the form below is the place to describe the job and the data it needs.
+Most of this list is product work, and that is the part I build. I build the interface, the model calls, the tools, the background tasks and the data around them. [Hiring me as your AI developer](/services/ai-products-and-agents/) shows how I'd start, and the form below is the place to describe the job and the data it needs.
