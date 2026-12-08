@@ -2,7 +2,7 @@
 title: 'Supabase RLS in a Lovable app: a pre-launch check'
 description: 'The Supabase row level security checks I run on a Lovable app before launch, from every table and every action to team data, views, storage and the secret key.'
 published: 2026-11-29
-updated: 2026-11-29
+updated: 2026-12-04
 service: take-over-an-app
 relatedArticles:
   - vibe-coded-app-security-checklist

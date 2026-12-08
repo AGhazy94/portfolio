@@ -3,7 +3,7 @@ title: 'AI real-estate platform: an audit, then the fixes'
 description: How I audited the live frontend of an AI platform for real-estate investors, ranked the problems by how much they hurt users and fixed them in that order.
 kind: AI platform for real-estate investors · Frontend lead
 order: 2
-updated: 2026-11-14
+updated: 2026-12-04
 imageAlt: A faulty property-page section stays contained within a blue boundary while neighbouring sections remain intact
 role: Frontend lead
 tags:

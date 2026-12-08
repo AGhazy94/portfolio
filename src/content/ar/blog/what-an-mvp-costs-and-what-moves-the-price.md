@@ -2,7 +2,7 @@
 title: 'تكلفة بناء النسخة الأولى (MVP)'
 description: 'لماذا تختلف عروض بناء النسخة الأولى، وما العوامل الـ9 التي تغيّر التكلفة، وكيف تحصل على تقدير يمكنك الاعتماد عليه قبل البدء.'
 published: 2026-10-13
-updated: 2026-11-16
+updated: 2026-12-08
 service: mvp-development
 relatedArticles:
   - freelance-developer-vs-agency-vs-fractional-cto

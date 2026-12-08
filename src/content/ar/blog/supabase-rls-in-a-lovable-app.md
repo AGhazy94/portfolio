@@ -2,7 +2,7 @@
 title: 'فحص RLS في Supabase قبل إطلاق تطبيق Lovable'
 description: 'فحوص الأمان على مستوى الصفوف التي أجريها في Supabase قبل إطلاق تطبيق Lovable، من قواعد كل جدول وعملية إلى بيانات الفريق وطرق العرض والتخزين والمفتاح السرّي.'
 published: 2026-11-29
-updated: 2026-11-29
+updated: 2026-12-04
 service: take-over-an-app
 relatedArticles:
   - vibe-coded-app-security-checklist
