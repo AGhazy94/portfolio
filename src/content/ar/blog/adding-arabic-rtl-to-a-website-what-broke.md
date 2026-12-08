@@ -2,7 +2,7 @@
 title: 'ما تعطّل عند إضافة العربية ودعم RTL إلى الموقع'
 description: 'ما تعطّل عند إطلاق الموقع بالعربية وكيف أصلحته، من ارتفاع السطر ووزن الخط وحجمه إلى الإنجليزية وسط النص العربي وعلامات الترقيم وصورة المشاركة.'
 published: 2026-11-29
-updated: 2026-11-29
+updated: 2026-12-04
 service: arabic-rtl-web-apps
 relatedArticles:
   - mistakes-in-arabic-rtl-web-apps

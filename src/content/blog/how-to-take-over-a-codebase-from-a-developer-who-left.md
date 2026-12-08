@@ -2,7 +2,7 @@
 title: 'Taking over a website from a previous developer'
 description: A checklist for taking over a website or web app from a previous developer, from getting access to shipping a first change without breaking production.
 published: 2026-10-13
-updated: 2026-11-30
+updated: 2026-12-04
 service: take-over-an-app
 relatedArticles:
   - fix-or-rebuild-an-inherited-web-app

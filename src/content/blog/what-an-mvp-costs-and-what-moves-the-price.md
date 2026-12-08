@@ -2,7 +2,7 @@
 title: 'MVP development cost: what changes the price'
 description: Why MVP development quotes differ so much, the nine things that change the cost, and how to get a number you can trust before you start.
 published: 2026-10-13
-updated: 2026-11-28
+updated: 2026-12-08
 service: mvp-development
 relatedArticles:
   - freelance-developer-vs-agency-vs-fractional-cto
@@ -66,7 +66,7 @@ Write down these answers before asking for an estimate:
 
 Send the same brief to each developer. Ask them to list their assumptions and what they left out, so you can compare like for like. If you're still deciding who to ask, [freelancer, agency or fractional CTO](/blog/freelance-developer-vs-agency-vs-fractional-cto/) compares the three.
 
-If you already have a prototype, built by hand or with an AI tool, find out whether it can be fixed before you pay for a new build. [Fix or rebuild](/blog/fix-or-rebuild-an-inherited-web-app/) covers how to decide, and [taking over an existing app](/services/take-over-an-app/) is how I'd start on one.
+If you already have a prototype, built by hand or with an AI tool, find out whether it can be fixed before you pay for a new build. [Fix or rebuild](/blog/fix-or-rebuild-an-inherited-web-app/) covers how to decide, and [taking over an existing app](/services/take-over-an-app/) is how I'd start on one. If the product is past its first version and you need the next set of features, or a site around it, [building your web app or website](/services/full-stack-development/) is the closer fit.
 
 ## Fixed price, hourly or monthly
 
