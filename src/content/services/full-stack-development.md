@@ -5,7 +5,7 @@ description: 'Freelance full-stack developer. I build web apps and websites in T
 cardTitle: 'Build your web app or website'
 cardSummary: 'A site or app with a real back end, with accounts, a database, forms, payments and an admin side. Built, deployed and explained.'
 order: 4
-updated: 2026-11-05
+updated: 2026-12-08
 imageAlt: 'A browser interface, server and database are joined by one continuous blue connection'
 lead: 'A site or app with a real back end: accounts, a database, forms, payments, an admin side. Built, deployed and explained.'
 fit:
@@ -13,6 +13,7 @@ fit:
   - 'You need to take payments, send emails, connect to another service or run work in the background.'
   - 'A marketing site must be fast, found by search engines and editable by non-developers.'
   - 'You have designs and need someone to build both the pages and everything behind them.'
+  - 'Your team needs an internal tool, such as a product configurator or an admin side, that a spreadsheet no longer covers.'
 notFit: "A five-page brochure site is cheaper and quicker on a website builder. I'm useful when the site needs accounts, a database, a content system, integrations or custom behaviour."
 gets:
   - title: 'Both halves, built together'
@@ -29,17 +30,20 @@ steps:
   - title: 'The first complete flow, live'
     text: 'The first complete page or flow, live, with its data and forms working.'
 experience:
-  - 'I have built customer-facing and internal apps in Next.js and React since 2022: dealer landing pages with a lead form for German and Swiss markets, the multi-language LEICHT site on a headless CMS and GraphQL, an internal kitchen configurator, a chat and task interface for an AI marketing product, and Stripe billing and subscription tables for a client app built through caisy.'
-  - 'The [work page](/work/) lists projects and what I did on each.'
+  - 'For LEICHT, a German kitchen maker, I built the leicht.com brand site end to end in Qwik, with content from a headless CMS over GraphQL and pages in several languages: the navigation and its search, the dealer search, the partner appointment-request flow and the catalog order form. I also built its internal kitchen configurator, hosted on AWS. The [LEICHT case study](/work/leicht/) has the details.'
+  - 'At caisy I worked on Next.js, tRPC and Drizzle codebases, with schema and migrations for Stripe billing and subscriptions, users and workspaces. On ScriptBee I built the chat interface, the task widget and the background tasks behind them, described in the [ScriptBee case study](/work/scriptbee/).'
+  - 'On an AI platform for real-estate investors I moved data fetching to the server with the Next.js App Router and built API routes such as the sign-up webhook. I have also built dealer landing pages with a lead form for German and Swiss markets. The [work page](/work/) lists the projects and what I did on each.'
 terms:
   - 'I work in TypeScript, React and Next.js on the front end, Node.js and PostgreSQL on the back end, and Tailwind CSS for styling. I have also built sites on headless CMS platforms.'
   - 'I scope by pages and features and quote before any work starts: fixed for a clear scope, monthly for ongoing work. You get a live preview link from the first week.'
   - "Send a short description in the form below: what the site or app should do, who uses it and when you'd like it live."
 faq:
-  - question: 'Do you build simple websites too?'
-    answer: "Yes, though for a five-page brochure site a website builder is cheaper and quicker. I'm useful when the site needs accounts, a database, a content system, integrations or custom behaviour."
-  - question: 'Which tools do you use?'
-    answer: 'TypeScript, React and Next.js on the front end, Node.js and PostgreSQL on the back end, and Tailwind CSS for styling. I have also built sites on headless CMS platforms.'
+  - question: 'How is this different from MVP development?'
+    answer: 'An MVP is the first version of a new product, cut down to prove one idea. This page is for a business that already knows what it needs: a customer area, a brand site on a content system, an internal tool or the next set of features. For a new idea, [MVP development](/services/mvp-development/) is the better fit.'
+  - question: 'Do you build marketing websites?'
+    answer: 'Yes, when the site does more than show pages. The LEICHT site has a dealer search, an appointment-request flow and a catalog order form, and editors change its content in several languages without a developer.'
+  - question: 'Do you always use Next.js?'
+    answer: "Mostly, but the project decides. ScriptBee's app is Next.js with Drizzle and background tasks; the LEICHT site is Qwik on a headless CMS. I explain the choice at the start, and it stays a common tool you can hire for later."
   - question: 'Can you work with an existing designer or agency?'
     answer: "Yes. I turn designs into working pages and put the logic behind them. I'm happy to work from Figma files, or alongside an agency that owns the design."
   - question: 'Will I be able to edit content myself?'
