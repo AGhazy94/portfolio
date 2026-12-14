@@ -16,12 +16,11 @@ On conflict: security and correctness > this file > existing patterns in the tou
 
 - **Text and filenames** → `rg` (`rg --files -g '<glob>'` to find by name). `rg`'s `-r` means
   `--replace`, not recursive — it silently mangles output.
-- **Symbols** (definition, callers, references, rename) → serena/LSP: `find_symbol`,
-  `find_declaration`, `find_referencing_symbols`, `get_symbols_overview`, `get_diagnostics_for_file`.
-  The `typescript` server indexes `.ts` files only — `.astro` components are text to it, so use `rg`
-  for them and say so before claiming "nothing else references this".
-- **Load the semantic tools before the session's first symbol lookup, and wait for them.** "Still
-  connecting" is the normal start state, never a reason to fall back to `rg`.
+- **Symbols** (definition, callers, references) → the `LSP` tool: `goToDefinition`,
+  `findReferences`, `documentSymbol`, `workspaceSymbol`, `incomingCalls`. A rename is
+  `findReferences` and then an edit at each site. The TypeScript server covers `.ts` files only —
+  `.astro` components are text to it, so use `rg` for them and say so before claiming "nothing else
+  references this". Type errors come from `npx astro check`.
 - **Fine as-is:** `… | rg foo`, `git log --grep=`, `find -type d`. Nothing enforces this rule;
   every agent is on the honour system.
 
