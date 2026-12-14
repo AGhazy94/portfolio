@@ -2,9 +2,8 @@
 
 > Instructions for Claude Code in this workspace.
 
-**[AGENTS.md](AGENTS.md) is the source of truth** for coding behaviour and constraints — shared by
-Claude Code, Codex, Cursor and Copilot — and wins on any conflict. It is imported here, so it is in
-context from turn 1:
+**[AGENTS.md](AGENTS.md) is the source of truth** for coding behaviour and constraints, and wins on
+any conflict. It is imported here, so it is in context from turn 1:
 
 @AGENTS.md
 

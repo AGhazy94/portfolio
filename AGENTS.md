@@ -1,6 +1,6 @@
 # Portfolio Guide
 
-Primary instruction source for every agent here (Claude Code, Codex, Copilot, Cursor). It gives
+Primary instruction source for Claude Code here, the only coding agent this repo supports. It gives
 directions; the code holds the specifics. When a rule names a file, read that file.
 
 **This file is always on.** Everything in it applies from turn 1, to every task, without being
@@ -38,6 +38,15 @@ On conflict: security and correctness > this file > existing patterns in the tou
 
 Comment only when the code cannot speak for itself: one short line stating the why, never the what.
 No narrative, no restating the code, no section banners. Longer reasoning belongs in the PR.
+
+## Commits and PRs
+
+- Commit titles follow Conventional Commits with an emoji before the type:
+  `<emoji> <type>[scope]: <description>`, imperative, 50 characters at most, no period. ✨ feat,
+  🐛 fix, ♻️ refactor, ⚡ perf, 💄 style, ✅ test, 📝 docs, 🏗️ build, 👷 ci, 🔧 chore, 🔍 seo. A
+  breaking change adds `!` after the type and a `BREAKING CHANGE:` footer.
+- PR descriptions come from the diff against the base branch only: one bullet per logical change,
+  six at most.
 
 ## Non-Negotiable Rules
 
