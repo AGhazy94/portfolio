@@ -1,8 +1,8 @@
 ---
 title: Fix or rebuild? How to decide on an inherited web app
-description: 'Refactor or rewrite? How to decide whether an inherited web app should be repaired or rebuilt, with the signs that point each way and a safer middle path.'
+description: 'Refactor or rewrite? How to decide whether an inherited or AI-built web app should be fixed or rebuilt, with the signs for each and a safer middle path.'
 published: 2026-10-13
-updated: 2026-11-30
+updated: 2026-12-16
 service: take-over-an-app
 relatedArticles:
   - how-to-take-over-a-codebase-from-a-developer-who-left
@@ -15,13 +15,15 @@ faq:
     answer: Yes, but less often than developers who dislike the code claim. A rewrite makes sense when the data model is wrong, the platform can't be maintained, or every change breaks something else.
   - question: Can I rebuild in stages instead of all at once?
     answer: Usually, and it is often the safer route. Replace one part at a time behind the existing app, and keep users on a working product while you do.
+  - question: Should I fix or rebuild an app built with Lovable, Bolt or Cursor?
+    answer: Fix it first, unless the tables don't match how your business works. Messy code from an AI tool can be repaired a piece at a time. Tables that don't match the business affect every screen built on them.
   - question: Who should make the decision?
     answer: You, with a written audit from someone who has read the code. The person who would earn more from a rewrite should not be the only voice.
 ---
 
 Fix it, in most cases. Rebuild only when an audit shows the data model is wrong across the app, the platform can't be upgraded, or every change breaks something unrelated. Even then, replacing one part at a time is usually safer than starting over.
 
-Someone hands you a web app they didn't build. It works, mostly, and it looks like a mess. Developers call this choice refactor vs rewrite, and the first instinct of many is to say "we should rewrite this". Sometimes that's right, but it's usually expensive and almost never the first step. This is how I decide.
+Someone hands you a web app they didn't build. It works, mostly, and it looks like a mess. Developers call this choice refactor vs rewrite, and the first instinct of many is to say "we should rewrite this". Sometimes that's right, but it's usually expensive and almost never the first step. This is how I decide when [I take over an app](/services/take-over-an-app/).
 
 ## Why the question is hard
 
@@ -74,6 +76,22 @@ Error reports went down, and more property pages got indexed. I fixed all of it 
 - The product has changed so much that the old structure fights every new feature.
 
 One of these alone doesn't mean you should rebuild. Several together usually do.
+
+## Should you fix or rebuild an AI-built app?
+
+The same rule applies to an app made with Lovable, Bolt, Replit or Cursor. Fix it first, in most cases. The screens are usually fine. The parts I most often rewrite are sign-in, payments and anything that touches other people's data, and you can replace those while the rest stays.
+
+Check these before you decide:
+
+- **Do the tables match your business?** List what you keep track of, such as customers, orders and invoices, and compare the list with the database. A missing column is a repair. If the same customer is stored in several places and nobody can say which one is right, that part needs rebuilding.
+- **Does each record say who it belongs to?** If it does, the missing access rules can be added to the database you have. If it doesn't, someone has to work out the owner of every existing record first, and that is a bigger job.
+- **Does the app run outside the tool?** Put the code in a GitHub repository you own and ask a developer to run it from there. If that works, it can be repaired like any other app.
+
+Repeated code and odd file names are not a reason to rebuild. Your users never see them, and a developer can tidy them up while fixing something else.
+
+Generating the app again from a new prompt is also a rebuild. You get new code that nobody has tested, and you still have to move your users and their data into it.
+
+If you decide to keep the app, [how to fix a vibe-coded app](/blog/how-to-fix-a-vibe-coded-app/) has the repairs in the order I make them.
 
 ## The middle path: replace one piece at a time
 

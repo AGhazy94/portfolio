@@ -57,13 +57,16 @@ const nodes = [
   image={image}
   imageAlt={data.imageAlt}
   cta
+  ctaNote={data.terms.at(-1)}
   wide
 >
   <ServiceBody
+    proof={data.proof}
     fit={data.fit}
     notFit={data.notFit}
     gets={data.gets}
     steps={data.steps}
+    maintenance={data.maintenance}
     experience={data.experience}
     terms={data.terms}
   />

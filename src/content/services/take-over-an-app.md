@@ -5,9 +5,10 @@ description: 'Did your developer leave, or does your Lovable or Bolt app break w
 cardTitle: 'Take over a stuck app'
 cardSummary: "The developer left, the prototype won't hold up with real users, or the team can't keep up. I read the code, tell you what is solid and what is risky, then ship the next release."
 order: 1
-updated: 2026-11-09
+updated: 2026-12-16
 imageAlt: 'An audited app has a broken path repaired in blue, leading to a finished release'
 lead: "The developer left, the prototype won't hold up with real users, or the team can't keep up. I read the code, tell you what is solid and what is risky, then ship the next release."
+proof: 'I audited the live frontend of an AI platform for real-estate investors and fixed its problems in order of how much they hurt users, with no rewrite. Error reports went down. [Read the audit](/work/real-estate-platform-audit/).'
 fit:
   - 'You built the first version with an AI tool such as Lovable, Bolt or Cursor. It works in the demo, but sign-in, payments or data break once real customers use it. I wrote up [how I fix these apps](/blog/how-to-fix-a-vibe-coded-app/) and [the security checks I run first](/blog/vibe-coded-app-security-checklist/).'
   - 'The developer who built your app stopped replying, or left, and nobody else knows how it runs.'
@@ -33,13 +34,18 @@ steps:
     text: 'Read access, a local copy, the audit and a short call to go through the note. We agree what to fix first, or you stop there.'
   - title: 'First fixes and first feature'
     text: "The first fixes and the first small feature, shipped to production if the deployment is safe to use, or to a staging copy if it isn't."
+maintenance:
+  title: 'Monthly maintenance after that'
+  text:
+    - 'Once the app is stable, I can keep looking after it. I watch for errors and downtime, fix bugs, keep the dependencies up to date and add small features. Every change goes in as a pull request, and nothing goes live without your OK.'
+    - 'When you report a problem, I reply by the next working day. We agree how maintenance is billed after the audit, once I know the app. The code and the notes stay in your accounts, so another developer can take over at any point.'
 experience:
   - "Since 2022 most of my work has been in codebases other people set up. The largest was caisy's CMS editor, a repository with more than 5,000 commits. I read the data model first, then traced one feature from the screen through the API to the database before I changed anything. At caisy I also built features on Next.js, tRPC and Drizzle codebases, including schema and migrations for Stripe billing and subscriptions."
   - 'On an AI platform for real-estate investors, I audited the live frontend, ranked the problems by how much they hurt users and fixed them in that order. Users whose login had expired used to land on an empty page with no way back to sign-in. One shared handler now catches that on every page. The [audit case study](/work/real-estate-platform-audit/) has the rest.'
   - "On ScriptBee's Next.js app, agent runs took two to ten minutes and were lost if a user refreshed the page. I moved them to background tasks that keep going after the tab closes. The [ScriptBee case study](/work/scriptbee/) has the details."
 terms:
   - 'Most of the apps I have taken on were TypeScript, React and Next.js, with Node.js and PostgreSQL behind them.'
-  - 'The audit has a fixed price, and you can stop after it. If you want me to carry on, I price the first fixes per phase. After that we agree a monthly retainer or a price per task, depending on how much you need me.'
+  - 'The audit has a fixed price, and you can stop after it. If you want me to carry on, I price the first fixes per phase. If you need me after that, we agree how ongoing work is billed.'
   - "Tell me what the app does, which stack it uses and what has gone wrong, and I'll reply with next steps."
 faq:
   - question: 'The developer who built our app left with no documentation. Can you take it over?'

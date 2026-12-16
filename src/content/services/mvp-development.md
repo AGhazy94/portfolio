@@ -5,9 +5,10 @@ description: 'Freelance product engineer and full-stack developer for MVPs: one 
 cardTitle: 'Build an MVP'
 cardSummary: 'One developer from first commit to launch. A small, working first version of your product that real users can try.'
 order: 3
-updated: 2026-11-26
+updated: 2026-12-16
 imageAlt: 'A paper sketch becomes fitted components and then a compact finished app'
 lead: 'One developer from first commit to launch. A small, working first version of your product that real people can sign up for and use.'
+proof: 'On ScriptBee, through caisy, I built the chat screens, the tasks widget and the background tasks that keep an AI run going after the tab closes. [Read the case study](/work/scriptbee/).'
 fit:
   - 'You have an idea and no technical co-founder, and want one person you can talk to directly.'
   - "You have a budget and a date, and you want a clear list of what is and isn't in version one."
@@ -46,7 +47,7 @@ faq:
   - question: 'Who owns the code?'
     answer: 'You do, from day one. I work in a repository and hosting accounts that you own.'
   - question: 'What happens after launch?'
-    answer: 'Real users always find things the plan missed. You can keep me on for a set number of days a month to fix and improve it, or take the code and the notes to another developer. The code stays readable either way.'
+    answer: 'Real users always find things the plan missed. You can keep me on for [monthly maintenance](/services/take-over-an-app/), billed the way we agree after launch, or take the code and the notes to another developer. The code stays readable either way.'
   - question: 'Can you build something with AI features?'
     answer: "Yes, in the sense of adding LLM-powered features to a product, such as a chat interface or background tasks that call a model. I have built chat and task interfaces on ScriptBee's Next.js app. I don't train models."
   - question: 'What does "product engineer" mean for my project?'

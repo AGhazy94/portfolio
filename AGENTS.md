@@ -1,6 +1,6 @@
 # Portfolio Guide
 
-Primary instruction source for every agent here (Claude Code, Codex, Copilot, Cursor). It gives
+Primary instruction source for Claude Code here, the only coding agent this repo supports. It gives
 directions; the code holds the specifics. When a rule names a file, read that file.
 
 **This file is always on.** Everything in it applies from turn 1, to every task, without being
@@ -16,12 +16,11 @@ On conflict: security and correctness > this file > existing patterns in the tou
 
 - **Text and filenames** → `rg` (`rg --files -g '<glob>'` to find by name). `rg`'s `-r` means
   `--replace`, not recursive — it silently mangles output.
-- **Symbols** (definition, callers, references, rename) → serena/LSP: `find_symbol`,
-  `find_declaration`, `find_referencing_symbols`, `get_symbols_overview`, `get_diagnostics_for_file`.
-  The `typescript` server indexes `.ts` files only — `.astro` components are text to it, so use `rg`
-  for them and say so before claiming "nothing else references this".
-- **Load the semantic tools before the session's first symbol lookup, and wait for them.** "Still
-  connecting" is the normal start state, never a reason to fall back to `rg`.
+- **Symbols** (definition, callers, references) → the `LSP` tool: `goToDefinition`,
+  `findReferences`, `documentSymbol`, `workspaceSymbol`, `incomingCalls`. A rename is
+  `findReferences` and then an edit at each site. The TypeScript server covers `.ts` files only —
+  `.astro` components are text to it, so use `rg` for them and say so before claiming "nothing else
+  references this". Type errors come from `npx astro check`.
 - **Fine as-is:** `… | rg foo`, `git log --grep=`, `find -type d`. Nothing enforces this rule;
   every agent is on the honour system.
 
@@ -38,6 +37,15 @@ On conflict: security and correctness > this file > existing patterns in the tou
 
 Comment only when the code cannot speak for itself: one short line stating the why, never the what.
 No narrative, no restating the code, no section banners. Longer reasoning belongs in the PR.
+
+## Commits and PRs
+
+- Commit titles follow Conventional Commits with an emoji before the type:
+  `<emoji> <type>[scope]: <description>`, imperative, 50 characters at most, no period. ✨ feat,
+  🐛 fix, ♻️ refactor, ⚡ perf, 💄 style, ✅ test, 📝 docs, 🏗️ build, 👷 ci, 🔧 chore, 🔍 seo. A
+  breaking change adds `!` after the type and a `BREAKING CHANGE:` footer.
+- PR descriptions come from the diff against the base branch only: one bullet per logical change,
+  six at most.
 
 ## Non-Negotiable Rules
 
@@ -71,7 +79,8 @@ No narrative, no restating the code, no section banners. Longer reasoning belong
   finished. Public copy lists what Ahmed did and does not add "what I didn't build" disclaimers;
   omission is the rule, never a false or implied claim. YAML values holding `: ` need quotes in
   frontmatter. Service pages are laid out from structured frontmatter (`lead`, `fit`, `gets`, `steps`,
-  `experience`, `terms`, `faq`) by `ServiceBody.astro`. A `work` entry with `status: draft` builds in
+  `experience`, `terms`, `faq`) by `ServiceBody.astro`. The last `terms` line also sits under the top
+  button, and the optional `proof` line shows beside the first testimonial. A `work` entry with `status: draft` builds in
   dev only and is the way to preview a finished site before the work exists. **Pictures** are found by
   file name: `src/assets/content/<services|blog|work>/<id>.png|jpg|webp` (16:9, no text in the image),
   with `imageAlt` in the frontmatter; they feed the hero, cards, JSON-LD and og:image. Briefs live in

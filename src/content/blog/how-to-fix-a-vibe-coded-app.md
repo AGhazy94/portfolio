@@ -2,7 +2,7 @@
 title: How to fix a vibe-coded app that breaks with real users
 description: How I fix a vibe-coded app built with Lovable, Bolt, Replit or Cursor that works in the demo but breaks once real users sign up, in order.
 published: 2026-11-09
-updated: 2026-11-16
+updated: 2026-12-16
 service: take-over-an-app
 imageAlt: A blue replacement piece repairs a bridge of interlocking panels, with a wrench below
 relatedArticles:
@@ -23,7 +23,7 @@ A lot of the apps I'm asked to look at now were built with Lovable, Bolt, Replit
 
 That's normal, and most of these apps can be fixed. The AI got you to a working demo fast. It just skipped the boring parts that real users hit first.
 
-These are the steps I take, in the order I take them.
+These are the steps I take, in the order I take them. If you'd rather hand the app over, [I take over apps like this](/services/take-over-an-app/) and start with a short audit.
 
 ## 1. Stop prompting the broken parts
 

@@ -21,6 +21,7 @@ interface Props {
   updated?: Date;
   faq?: { question: string; answer: string }[];
   cta?: boolean;
+  ctaNote?: string;
   // Wide pages lay their own sections out in the slot; the rest get a readable Markdown column.
   wide?: boolean;
   image?: ImageMetadata;
@@ -41,6 +42,7 @@ const {
   updated,
   faq = [],
   cta = false,
+  ctaNote,
   wide = false,
   image,
   imageAlt = '',
@@ -159,6 +161,7 @@ const graph = [
                 {ui.hero.contact}
               </a>
             )}
+            {ctaNote && <RichText source={ctaNote} class="mt-4 max-w-[44ch] text-ui text-pretty text-muted" />}
           </div>
           {image && (
             <div class="overflow-hidden rounded-media border border-divider bg-surface">

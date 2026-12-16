@@ -1,8 +1,8 @@
 ---
-title: 'Code audit: what it should tell you'
-description: What a short code audit of a stuck web app should give you. One page in plain words, the risks, keep, fix or rebuild, and the fixes in order.
+title: 'Code audit: what it checks and what you get'
+description: What a code audit checks in a web app, the signs yours needs one, and what you should get back. One page in plain words, with the fixes in order.
 published: 2026-11-05
-updated: 2026-11-28
+updated: 2026-12-16
 service: take-over-an-app
 relatedArticles:
   - fix-or-rebuild-an-inherited-web-app
@@ -11,6 +11,8 @@ imageAlt: A magnifying glass identifies a cracked module beside a short report w
 faq:
   - question: How much should an app audit cost?
     answer: It depends on the size of the app, so there is no single number. What matters more is that the price is agreed before it starts, and that you can stop after it and keep the note.
+  - question: Do I need a code audit before scaling my app?
+    answer: It's a good time for one. A fault in access rules or payments reaches more people as you grow, and it is cheaper to fix before you spend money on bringing them in.
   - question: Do I need to be technical to read the audit?
     answer: No. It should be written for the person who pays for the app. If a risk isn't about your customers or your money, it shouldn't be at the top of the list.
   - question: Should the person who audits the app also fix it?
@@ -21,7 +23,32 @@ A good code audit gives you one page in plain words: what works, what could hurt
 
 Your app is stuck. Maybe it was built with an AI tool and breaks once real customers use it, or the developer stopped replying. Either way, someone has to look at the code before anyone can tell you what to do next.
 
-That look is the audit. This is what you should get back from it, whoever does it.
+That look is the audit. This is when you need one, what it checks and what you should get back, whoever does it. If you want one now, [this is how mine works](/services/take-over-an-app/).
+
+## Signs your app needs a code audit
+
+- Every fix, or every new prompt, breaks something else.
+- Customers tell you about failures before any tool does.
+- The developer has left and nobody can explain how the app is deployed.
+- An AI tool wrote the app and nobody has checked who can read the data.
+- You are about to spend money on growth or a large feature, and nobody can say whether the app will cope.
+
+You don't need an audit for one bug when you already know where it is. Pay for that fix instead.
+
+## What a code audit checks
+
+Whoever does it should read the code and also use the app as a new customer would. These are the things to look at:
+
+- **Access.** Who can read and change each record, and whether the database enforces it or the screen only hides it.
+- **Secrets.** Whether API keys sit in the browser code or in the repository's history.
+- **The data model.** Whether the tables match how the business works.
+- **The main flow.** Sign up, do the main thing, pay, on a phone and on a laptop.
+- **Payments.** Whether the payment provider confirms each payment to the server, or the app trusts what the browser says.
+- **Failures.** What a customer sees when a login expires or one part of a page breaks.
+- **Deployment.** Whether a developer can run the app, ship a change and undo it, and whether there are backups.
+- **Dependencies and tests.** Which libraries are out of support, and what the tests cover.
+
+If an AI tool built your app, start with access. It's the most common security problem I find in those apps. The [vibe coding security checklist](/blog/vibe-coded-app-security-checklist/) has the checks you can run yourself.
 
 ## One page, in plain words
 
