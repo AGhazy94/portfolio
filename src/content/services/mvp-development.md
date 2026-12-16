@@ -47,7 +47,7 @@ faq:
   - question: 'Who owns the code?'
     answer: 'You do, from day one. I work in a repository and hosting accounts that you own.'
   - question: 'What happens after launch?'
-    answer: 'Real users always find things the plan missed. You can keep me on for a set number of days a month to fix and improve it, or take the code and the notes to another developer. The code stays readable either way.'
+    answer: 'Real users always find things the plan missed. You can keep me on for [monthly maintenance](/services/take-over-an-app/), billed the way we agree after launch, or take the code and the notes to another developer. The code stays readable either way.'
   - question: 'Can you build something with AI features?'
     answer: "Yes, in the sense of adding LLM-powered features to a product, such as a chat interface or background tasks that call a model. I have built chat and task interfaces on ScriptBee's Next.js app. I don't train models."
   - question: 'What does "product engineer" mean for my project?'
