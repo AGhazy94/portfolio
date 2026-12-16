@@ -17,10 +17,13 @@ const serviceSchema = z.object({
   updated: z.coerce.date(),
   imageAlt: z.string().optional(),
   lead: z.string(),
+  // One shipped result, shown with a client quote right under the header.
+  proof: z.string().optional(),
   fit: z.array(z.string()),
   notFit: z.string().optional(),
   gets: z.array(card),
   steps: z.array(card),
+  maintenance: z.object({ title: z.string(), text: z.array(z.string()) }).optional(),
   experience: z.array(z.string()),
   // ServiceBody sets the last line beside the CTA, so the terms need at least one line before it.
   terms: z.array(z.string()).min(2),

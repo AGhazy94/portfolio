@@ -5,9 +5,10 @@ description: 'Freelance product engineer and full-stack developer for MVPs: one 
 cardTitle: 'Build an MVP'
 cardSummary: 'One developer from first commit to launch. A small, working first version of your product that real users can try.'
 order: 3
-updated: 2026-11-26
+updated: 2026-12-16
 imageAlt: 'A paper sketch becomes fitted components and then a compact finished app'
 lead: 'One developer from first commit to launch. A small, working first version of your product that real people can sign up for and use.'
+proof: 'On ScriptBee, through caisy, I built the chat screens, the tasks widget and the background tasks that keep an AI run going after the tab closes. [Read the case study](/work/scriptbee/).'
 fit:
   - 'You have an idea and no technical co-founder, and want one person you can talk to directly.'
   - "You have a budget and a date, and you want a clear list of what is and isn't in version one."

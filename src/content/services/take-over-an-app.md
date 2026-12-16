@@ -5,9 +5,10 @@ description: 'Did your developer leave, or does your Lovable or Bolt app break w
 cardTitle: 'Take over a stuck app'
 cardSummary: "The developer left, the prototype won't hold up with real users, or the team can't keep up. I read the code, tell you what is solid and what is risky, then ship the next release."
 order: 1
-updated: 2026-11-09
+updated: 2026-12-16
 imageAlt: 'An audited app has a broken path repaired in blue, leading to a finished release'
 lead: "The developer left, the prototype won't hold up with real users, or the team can't keep up. I read the code, tell you what is solid and what is risky, then ship the next release."
+proof: 'I audited the live frontend of an AI platform for real-estate investors and fixed its problems in order of how much they hurt users, with no rewrite. Error reports went down. [Read the audit](/work/real-estate-platform-audit/).'
 fit:
   - 'You built the first version with an AI tool such as Lovable, Bolt or Cursor. It works in the demo, but sign-in, payments or data break once real customers use it. I wrote up [how I fix these apps](/blog/how-to-fix-a-vibe-coded-app/) and [the security checks I run first](/blog/vibe-coded-app-security-checklist/).'
   - 'The developer who built your app stopped replying, or left, and nobody else knows how it runs.'
@@ -33,6 +34,11 @@ steps:
     text: 'Read access, a local copy, the audit and a short call to go through the note. We agree what to fix first, or you stop there.'
   - title: 'First fixes and first feature'
     text: "The first fixes and the first small feature, shipped to production if the deployment is safe to use, or to a staging copy if it isn't."
+maintenance:
+  title: 'Monthly maintenance after that'
+  text:
+    - 'Once the app is stable, I can keep looking after it: bug fixes, dependency updates, small features and notes that stay current. Every change goes in as a pull request, and nothing goes live without your OK.'
+    - 'You keep me on for a set number of days a month, or pay per task when something comes up. The code and the notes stay in your accounts, so another developer can take over at any point.'
 experience:
   - "Since 2022 most of my work has been in codebases other people set up. The largest was caisy's CMS editor, a repository with more than 5,000 commits. I read the data model first, then traced one feature from the screen through the API to the database before I changed anything. At caisy I also built features on Next.js, tRPC and Drizzle codebases, including schema and migrations for Stripe billing and subscriptions."
   - 'On an AI platform for real-estate investors, I audited the live frontend, ranked the problems by how much they hurt users and fixed them in that order. Users whose login had expired used to land on an empty page with no way back to sign-in. One shared handler now catches that on every page. The [audit case study](/work/real-estate-platform-audit/) has the rest.'

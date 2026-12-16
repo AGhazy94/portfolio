@@ -1,20 +1,25 @@
 ---
 import Icon from './Icon.astro';
 import RichText from './RichText.astro';
+import TestimonialCard from './TestimonialCard.astro';
 import { useCopy } from '../i18n';
 
 interface Props {
+  proof?: string;
   fit: string[];
   notFit?: string;
   gets: { title: string; text: string }[];
   steps: { title: string; text: string }[];
+  maintenance?: { title: string; text: string[] };
   experience: string[];
   terms: string[];
 }
 
-const { fit, notFit, gets, steps, experience, terms } = Astro.props;
-const { ui } = await useCopy(Astro.currentLocale);
+const { proof, fit, notFit, gets, steps, maintenance, experience, terms } = Astro.props;
+const { ui, locale, testimonials } = await useCopy(Astro.currentLocale);
 const copy = ui.service;
+// First in profile.ts on purpose: it answers the fear of a developer who misses dates or goes quiet.
+const quote = testimonials[0]!;
 // Every service ends its terms by asking for the brief, so that line sits beside the button.
 const cta = terms.at(-1)!;
 
@@ -26,6 +31,16 @@ const getsInThree = gets.length % 3 === 0;
 // A card left alone on the last row of 2 columns fills it, so the grid never ends on an empty cell.
 const wideLast = (count: number, index: number) => count % 2 === 1 && index === count - 1 && 'md:col-span-2';
 ---
+
+{proof && (
+  <div class="mt-[clamp(40px,6cqi,72px)] grid gap-8 lg:grid-cols-[1fr_1.2fr] lg:items-center lg:gap-14">
+    <RichText source={proof} class="max-w-[44ch] border-s-2 border-brand ps-5 text-reading text-fg" />
+    <div>
+      <TestimonialCard item={quote} />
+      {locale !== 'en' && <p class="mt-3 text-caption text-muted">{ui.testimonials.original}</p>}
+    </div>
+  </div>
+)}
 
 <section aria-labelledby="fit-title" class={section}>
   <h2 id="fit-title" class={heading}>
@@ -72,6 +87,19 @@ const wideLast = (count: number, index: number) => count % 2 === 1 && index === 
     ))}
   </ol>
 </section>
+
+{maintenance && (
+  <section aria-labelledby="maintenance-title" class={section}>
+    <h2 id="maintenance-title" class={heading}>
+      {maintenance.title}
+    </h2>
+    <div class="grid gap-4">
+      {maintenance.text.map((paragraph) => (
+        <RichText source={paragraph} class={prose} />
+      ))}
+    </div>
+  </section>
+)}
 
 <section aria-labelledby="experience-title" class={section}>
   <h2 id="experience-title" class={heading}>

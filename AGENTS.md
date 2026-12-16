@@ -79,7 +79,8 @@ No narrative, no restating the code, no section banners. Longer reasoning belong
   finished. Public copy lists what Ahmed did and does not add "what I didn't build" disclaimers;
   omission is the rule, never a false or implied claim. YAML values holding `: ` need quotes in
   frontmatter. Service pages are laid out from structured frontmatter (`lead`, `fit`, `gets`, `steps`,
-  `experience`, `terms`, `faq`) by `ServiceBody.astro`. A `work` entry with `status: draft` builds in
+  `experience`, `terms`, `faq`) by `ServiceBody.astro`. The last `terms` line also sits under the top
+  button, and the optional `proof` line shows beside the first testimonial. A `work` entry with `status: draft` builds in
   dev only and is the way to preview a finished site before the work exists. **Pictures** are found by
   file name: `src/assets/content/<services|blog|work>/<id>.png|jpg|webp` (16:9, no text in the image),
   with `imageAlt` in the frontmatter; they feed the hero, cards, JSON-LD and og:image. Briefs live in

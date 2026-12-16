@@ -23,7 +23,7 @@ A good code audit gives you one page in plain words: what works, what could hurt
 
 Your app is stuck. Maybe it was built with an AI tool and breaks once real customers use it, or the developer stopped replying. Either way, someone has to look at the code before anyone can tell you what to do next.
 
-That look is the audit. This is when you need one, what it checks and what you should get back, whoever does it.
+That look is the audit. This is when you need one, what it checks and what you should get back, whoever does it. If you want one now, [this is how mine works](/services/take-over-an-app/).
 
 ## Signs your app needs a code audit
 
