@@ -5,7 +5,7 @@ description: 'Did your developer leave, or does your Lovable or Bolt app break w
 cardTitle: 'Take over a stuck app'
 cardSummary: "The developer left, the prototype won't hold up with real users, or the team can't keep up. I read the code, tell you what is solid and what is risky, then ship the next release."
 order: 1
-updated: 2026-12-16
+updated: 2026-12-19
 imageAlt: 'An audited app has a broken path repaired in blue, leading to a finished release'
 lead: "The developer left, the prototype won't hold up with real users, or the team can't keep up. I read the code, tell you what is solid and what is risky, then ship the next release."
 proof: 'I audited the live frontend of an AI platform for real-estate investors and fixed its problems in order of how much they hurt users, with no rewrite. Error reports went down. [Read the audit](/work/real-estate-platform-audit/).'
@@ -18,7 +18,7 @@ fit:
 notFit: 'Not what you need if you want a brand-new product built from nothing. [MVP development](/services/mvp-development/) covers that.'
 gets:
   - title: 'A one-page audit first'
-    text: "I read the code, the deployment and the data model, and I run the app. You get one page in plain words. It says what works, what could hurt your customers, whether I'd keep, fix or rebuild, and the fixes in order with a price for each. You can forward it to a co-founder or investor as it is."
+    text: "I read the code, the deployment and the data model, and I run the app. You get one page in plain words. It says what works, what could hurt your customers, whether I'd keep, fix or rebuild, and the fixes in order with a price for each. You can forward it to a co-founder or investor as it is. [Here is a real example](/blog/code-audit-report-example/)."
   - title: 'You can stop after the audit'
     text: 'The audit has a fixed price. If you stop there, the note is yours to keep and to give to any developer.'
   - title: 'Access stays in your name'
