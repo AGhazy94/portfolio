@@ -6,6 +6,7 @@ updated: 2026-11-29
 service: arabic-rtl-web-apps
 relatedArticles:
   - mistakes-in-arabic-rtl-web-apps
+imageAlt: 'Two mirrored page panels; on the right-to-left one, a blue gauge widens the space between lines, with a small share card below'
 faq:
   - question: Is setting dir="rtl" enough to add Arabic?
     answer: It flips the text flow. It doesn't fix line height, font weight, English words inside Arabic sentences, punctuation or images drawn at build time.

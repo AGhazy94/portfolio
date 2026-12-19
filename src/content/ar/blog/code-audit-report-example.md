@@ -7,6 +7,7 @@ service: take-over-an-app
 relatedArticles:
   - what-an-app-audit-should-tell-you
   - fix-or-rebuild-an-inherited-web-app
+imageAlt: 'تقرير من صفحة واحدة عليه مفتاح أزرق مضبوط على الإبقاء، وإلى جانبه بطاقات إصلاح مرتّبة لكل منها ساعة صغيرة'
 faq:
   - question: 'هل هذه مراجعة حقيقية؟'
     answer: 'نعم. راجعت تطبيقي في 19 ديسمبر 2026 قبل إطلاقه. تحقّقت من كل ملاحظة في الكود أو أعدت إنتاجها باختبار. تقرير العميل يأتي بالشكل نفسه، ولا يراه غيره.'
