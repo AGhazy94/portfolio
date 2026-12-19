@@ -2,7 +2,7 @@
 title: 'Code audit: what it checks and what you get'
 description: What a code audit checks in a web app, the signs yours needs one, and what you should get back. One page in plain words, with the fixes in order.
 published: 2026-11-05
-updated: 2026-12-16
+updated: 2026-12-19
 service: take-over-an-app
 relatedArticles:
   - fix-or-rebuild-an-inherited-web-app
@@ -52,7 +52,7 @@ If an AI tool built your app, start with access. It's the most common security p
 
 ## One page, in plain words
 
-The audit is for you, not for another developer. You should be able to read it in five minutes and forward it to a co-founder or an investor without explaining it.
+The audit is for you, not for another developer. You should be able to read it in five minutes and forward it to a co-founder or an investor without explaining it. [Here is a real one](/blog/code-audit-report-example/), from an audit of my own app.
 
 If you get twenty pages of tool output or a list of library versions, the work isn't finished. Someone still has to turn it into decisions.
 
