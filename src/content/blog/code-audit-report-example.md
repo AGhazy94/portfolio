@@ -7,6 +7,7 @@ service: take-over-an-app
 relatedArticles:
   - what-an-app-audit-should-tell-you
   - fix-or-rebuild-an-inherited-web-app
+imageAlt: 'A one-page report with a blue switch set to keep, beside an ordered stack of fix cards, each with a small clock'
 faq:
   - question: Is this a real audit?
     answer: Yes. I audited my own app on 19 December 2026, before its first release. Every finding was checked in the code or reproduced with a test. A client's note has the same shape, and only the client sees it.

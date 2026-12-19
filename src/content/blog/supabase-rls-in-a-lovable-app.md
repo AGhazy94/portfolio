@@ -7,6 +7,7 @@ service: take-over-an-app
 relatedArticles:
   - vibe-coded-app-security-checklist
   - how-to-take-a-lovable-app-to-production
+imageAlt: 'A database table with a lock on every row; a hand with a blue key reaches only its own row while another hand stops at a different row'
 faq:
   - question: Is the Supabase key in my Lovable app's code a problem?
     answer: The publishable key (called "anon" on older projects) is fine to be public, as long as row level security is on and the rules are right. The secret key (the older "service_role" key) never is, because it skips every database rule.

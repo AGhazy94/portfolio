@@ -7,6 +7,7 @@ service: take-over-an-app
 relatedArticles:
   - vibe-coded-app-security-checklist
   - how-to-take-a-lovable-app-to-production
+imageAlt: 'جدول قاعدة بيانات لكل صف فيه قفل، ويد تحمل مفتاحًا أزرق تصل إلى صفها فقط بينما تتوقّف يد أخرى عند صف آخر'
 faq:
   - question: 'هل هناك مشكلة في وجود مفتاح Supabase في كود تطبيقي على Lovable؟'
     answer: 'يمكن أن يكون المفتاح القابل للنشر عامًا (اسمه «anon» في المشاريع القديمة) ما دام الأمان على مستوى الصفوف مفعّلًا وقواعده صحيحة. لا تُظهر المفتاح السرّي («service_role» سابقًا) للعلن، فهو يتجاوز كل قواعد قاعدة البيانات.'
